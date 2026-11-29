@@ -200,3 +200,5 @@ Las fichas nuevas se publican con `noindex` hasta que se marcan como revisadas.
 - 27/11: +4 guías de piezas (alternador, motor de arranque, rótulas de dirección, electroventilador) y +2 blog (tracción delantera/trasera/4x4, SUV o berlina); mejora en profundidad de testigos nivel de refrigerante, bombilla fundida, control de crucero, Auto Hold, GLP/GNC y agua en el combustible. 339 artículos.
 
 - 28/11: +4 guías de piezas (rodamiento de rueda, bieletas y silentblocks, calentadores diésel, ruidos de la caja de cambios), +2 blog (reparar o cambiar coche viejo, frenada regenerativa) y mejora en profundidad de P0087 VAG, P0115, borrar códigos OBD2, P2002 PSA, P0401 Renault y P2263. 345 artículos.
+
+- 29/11: +4 guías (soportes de motor, regeneración fallida del FAP, ruido de taqués, ruido/fuga del escape), +2 blog (combustible equivocado, cadenas de nieve) y mejora de P0243, P0237, datos en vivo OBD2, P0106, P0110 y P0299 VAG. 351 artículos.
