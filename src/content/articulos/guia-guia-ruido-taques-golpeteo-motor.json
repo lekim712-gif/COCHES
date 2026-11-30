@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Síntomas de ruido de taqués y golpeteo en el motor: causas, pruebas y coste",
   "datePublished": "2026-11-29",
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-11-30",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "guia-coche-consume-aceite",
     "guia-distribucion-variable-vvt"
   ],
-  "featured_image": "/img/articulos/guia-guia-ruido-taques-golpeteo-motor.webp"
+  "featured_image": "/img/articulos/guia-guia-ruido-taques-golpeteo-motor.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-11-30"
 }

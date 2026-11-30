@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Cadenas de nieve: cuándo usarlas, cómo elegirlas y cómo ponerlas",
   "datePublished": "2026-11-29",
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-11-30",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -57,5 +57,7 @@
     "guia-coche-invierno",
     "protocolo-averia-en-carretera"
   ],
-  "featured_image": "/img/articulos/blog-cadenas-de-nieve-cuando-usarlas-como-ponerlas.webp"
+  "featured_image": "/img/articulos/blog-cadenas-de-nieve-cuando-usarlas-como-ponerlas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-11-30"
 }

@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Alternador averiado: síntomas, causas y cómo comprobarlo",
   "datePublished": "2026-11-27",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-11-30",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -57,5 +57,7 @@
     "testigo-bateria",
     "guia-ruido-correa-accesorios"
   ],
-  "featured_image": "/img/articulos/guia-guia-alternador-averiado-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-alternador-averiado-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-11-30"
 }

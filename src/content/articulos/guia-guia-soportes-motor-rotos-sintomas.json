@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Síntomas de soportes de motor rotos o desgastados: causas, pruebas y coste",
   "datePublished": "2026-11-29",
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-11-30",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "guia-bieletas-silentblocks-ruidos-sintomas",
     "guia-caja-cambios-ruidos-marchas-rascan"
   ],
-  "featured_image": "/img/articulos/guia-guia-soportes-motor-rotos-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-soportes-motor-rotos-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-11-30"
 }

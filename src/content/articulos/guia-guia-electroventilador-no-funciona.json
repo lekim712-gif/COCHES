@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Electroventilador que no funciona: síntomas y causas",
   "datePublished": "2026-11-27",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-11-30",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -57,5 +57,7 @@
     "guia-reles-del-coche-como-comprobarlos",
     "p0480"
   ],
-  "featured_image": "/img/articulos/guia-guia-electroventilador-no-funciona.webp"
+  "featured_image": "/img/articulos/guia-guia-electroventilador-no-funciona.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-11-30"
 }

@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Síntomas de un rodamiento de rueda desgastado: causas, pruebas y coste",
   "datePublished": "2026-11-28",
-  "dateModified": "2026-11-28",
+  "dateModified": "2026-11-30",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -58,5 +58,7 @@
     "guia-coche-tira-a-un-lado",
     "testigo-abs"
   ],
-  "featured_image": "/img/articulos/guia-guia-rodamiento-rueda-desgastado-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-rodamiento-rueda-desgastado-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-11-30"
 }

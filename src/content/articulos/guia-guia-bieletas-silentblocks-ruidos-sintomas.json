@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Bieletas y silentblocks: golpeteos, holguras y síntomas, causas, pruebas y coste",
   "datePublished": "2026-11-28",
-  "dateModified": "2026-11-28",
+  "dateModified": "2026-11-30",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "guia-coche-tira-a-un-lado",
     "guia-neumaticos-desgastados"
   ],
-  "featured_image": "/img/articulos/guia-guia-bieletas-silentblocks-ruidos-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-bieletas-silentblocks-ruidos-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-11-30"
 }

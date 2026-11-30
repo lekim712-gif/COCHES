@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Síntomas de calentadores diésel averiados: causas, pruebas y coste",
   "datePublished": "2026-11-28",
-  "dateModified": "2026-11-28",
+  "dateModified": "2026-11-30",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "guia-humo-del-escape",
     "guia-tirones-diesel"
   ],
-  "featured_image": "/img/articulos/guia-guia-calentadores-diesel-averiados-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-calentadores-diesel-averiados-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-11-30"
 }
