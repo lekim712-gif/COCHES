@@ -204,3 +204,5 @@ Las fichas nuevas se publican con `noindex` hasta que se marcan como revisadas.
 - 29/11: +4 guías (soportes de motor, regeneración fallida del FAP, ruido de taqués, ruido/fuga del escape), +2 blog (combustible equivocado, cadenas de nieve) y mejora de P0243, P0237, datos en vivo OBD2, P0106, P0110 y P0299 VAG. 351 artículos.
 
 - 30/11: +4 guías (ruido al girar el volante, bornes sulfatados, válvula PCV, alineación y equilibrado), +2 blog (accidente leve y parte amistoso, conducir en autopista) y mejora de P0107, P0122, P2463, C0035, P0088 y P0130. 357 artículos. Resumen AdSense en docs/ADSENSE-RESUMEN-30-11.md.
+
+- 01/12: +4 guías (valvulina de la caja manual, pedal de embrague, servofreno y bomba de vacío, motor gripado), +2 blog (batería start-stop AGM/EFB, coche en zona inundada) y mejora de P0016, P0305, P0069, P0011, guía de fusibles y guía de arrancar con cables. 363 artículos. Desde hoy se puede pedir la revisión de AdSense.
