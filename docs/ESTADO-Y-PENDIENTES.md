@@ -206,3 +206,5 @@ Las fichas nuevas se publican con `noindex` hasta que se marcan como revisadas.
 - 30/11: +4 guías (ruido al girar el volante, bornes sulfatados, válvula PCV, alineación y equilibrado), +2 blog (accidente leve y parte amistoso, conducir en autopista) y mejora de P0107, P0122, P2463, C0035, P0088 y P0130. 357 artículos. Resumen AdSense en docs/ADSENSE-RESUMEN-30-11.md.
 
 - 01/12: +4 guías (valvulina de la caja manual, pedal de embrague, servofreno y bomba de vacío, motor gripado), +2 blog (batería start-stop AGM/EFB, coche en zona inundada) y mejora de P0016, P0305, P0069, P0011, guía de fusibles y guía de arrancar con cables. 363 artículos. Desde hoy se puede pedir la revisión de AdSense.
+
+- 02/12: +4 guías (elevalunas eléctrico, cierre centralizado y alarma, caja automática que da tirones, aceite y refrigerante mezclados), +2 blog (neumáticos run-flat, tipos de carga del coche eléctrico) y mejora de P0235 y las guías de ruidos de suspensión, vibraciones del volante, calefacción, escáner OBD2 y consumo excesivo. 369 artículos.
