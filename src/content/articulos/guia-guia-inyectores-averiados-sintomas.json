@@ -1,0 +1,61 @@
+{
+  "type": "guia",
+  "name": "Inyectores averiados o sucios: síntomas y pruebas",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "review_status": "draft-ia",
+  "generated_by": "Claude (redactada en sesión de trabajo)",
+  "seo": {
+    "meta_title": "Inyectores averiados o sucios: síntomas y pruebas",
+    "meta_description": "Ralentí inestable, humo, más consumo, fallos de encendido o exceso de retorno en diésel: cómo reconocer inyectores averiados, qué pruebas hacer y cuánto cuesta.",
+    "slug": "guia-inyectores-averiados-sintomas"
+  },
+  "content_html": "<h1>Inyectores averiados o sucios: síntomas y pruebas</h1>\n<p class=\"intro\">Los inyectores pulverizan el combustible en el momento y la cantidad exactos que pide la centralita. Si se ensucian, gotean o se atascan, el motor lo nota en el ralentí, en el consumo y en la combustión. Aquí aprenderás a reconocer los síntomas, a distinguir una avería de una simple suciedad y a saber qué pruebas hace el taller.</p>\n<h2>Ficha técnica</h2>\n<table class=\"ficha\"><tbody><tr><th scope=\"row\">Gravedad del fallo</th><td>Media-alta: afecta a consumo y emisiones y puede dañar el catalizador o el motor</td></tr><tr><th scope=\"row\">Sistemas afectados</th><td>Inyectores, raíl de combustible, circuito de retorno en diésel, bobina de encendido y centralita</td></tr><tr><th scope=\"row\">Coste estimado de taller</th><td>40–1.500 € según diagnóstico, limpieza, un inyector o el juego completo</td></tr><tr><th scope=\"row\">Herramientas necesarias</th><td>Escáner OBD2 y pruebas de caudal en taller; en casa solo comprobaciones visuales</td></tr></tbody></table>\n<!--ad-slot-1-->\n<h2>Síntomas habituales</h2><ul><li>Ralentí inestable, con el régimen subiendo y bajando o con vibraciones en la carrocería.</li><li>Fallos de encendido o tirones, a veces con testigo de motor intermitente.</li><li>Aumento de consumo sin cambio en la forma de conducir.</li><li>Humo negro en acelerones o humo blanco-azulado al arrancar, según el tipo de fallo.</li><li>Arranque difícil, sobre todo en frío, o motor que se cala al soltar el acelerador.</li><li>Olor a combustible sin quemar en el escape o dilución de combustible en el aceite.</li><li>En diésel, ruido anormal de golpeteo, humo y, en algunos casos, retorno excesivo en el circuito de combustible.</li></ul>\n<h2>Causas principales</h2><ul><li>Depósitos de carbonilla y barniz en la tobera que deforman el chorro.</li><li>Inyector pegado, que no abre o no cierra bien, o que gotea tras el cierre.</li><li>Bobina interna, solenoide o actuador piezoeléctrico averiado.</li><li>Combustible de baja calidad o contaminado con agua o suciedad.</li><li>Filtro de combustible saturado que deja pasar partículas.</li><li>Cableado, conector o masa con falsos contactos.</li><li>Desgaste normal por kilometraje o presión de combustible fuera de rango.</li></ul>\n<h2>Cómo trabaja un inyector y qué pasa cuando se estropea</h2><p>Un inyector es una válvula de precisión controlada por la centralita. En gasolina abre milisegundos y pulveriza una niebla fina; en diésel de raíl común lo hace a una presión muy superior. Su trabajo es lograr una mezcla homogénea. Con la tobera sucia, el chorro se deforma o se reduce y la combustión se vuelve irregular.</p><p>Un inyector que no abre deja un cilindro pobre y provoca fallo de encendido. Uno que gotea inunda el cilindro y genera humo y consumo extra. En diésel, un inyector deteriorado puede derivar demasiado combustible por el circuito de retorno, lo que afecta a la presión y al arranque. Aquí describimos el diagnóstico; para la limpieza consulta la guía específica de limpieza de inyectores.</p><h2>Tabla: síntoma, causa probable y qué hacer</h2><table class=\"cmp\"><thead><tr><th>Síntoma</th><th>Causa probable</th><th>Qué hacer</th></tr></thead><tbody><tr><td>Ralentí inestable</td><td>Inyector sucio o con goteo</td><td>Escáner y prueba de caudal por cilindro</td></tr><tr><td>Tirones y fallo en un cilindro</td><td>Inyector atascado o bobina</td><td>Identificar el cilindro y diagnosticar en taller</td></tr><tr><td>Humo negro</td><td>Exceso de combustible</td><td>Revisar inyectores y presión del raíl</td></tr><tr><td>Humo blanco-azulado al arrancar</td><td>Inyector que gotea o aceite diluido</td><td>Revisión de inyectores y nivel de aceite</td></tr><tr><td>Consumo disparado</td><td>Mezcla rica por goteo</td><td>Comprobar estanqueidad de inyectores</td></tr><tr><td>Arranque difícil en frío</td><td>Pulverización deficiente</td><td>Revisar inyectores y calentadores en diésel</td></tr><tr><td>Retorno excesivo en diésel</td><td>Inyector desgastado</td><td>Prueba de retorno en taller</td></tr></tbody></table>\n<h2>Árbol de decisión: del síntoma a la causa</h2><ol><li>Descarta lo sencillo primero: nivel de aceite, estado del filtro de combustible y calidad del último repostaje.</li><li>Lee los códigos con un escáner OBD2; los fallos de encendido de un cilindro concreto o los de circuito de inyector son pistas directas.</li><li>Observa los datos en vivo: correcciones de combustible muy altas o desequilibrio entre cilindros apuntan a mezcla anómala.</li><li>Si el fallo se concentra en un cilindro, el taller intercambia bobina o bujía con la de otro para ver si el fallo se mueve.</li><li>Si el fallo se queda en el mismo cilindro, se sospecha del inyector y se mide su resistencia y su caudal según el manual del fabricante.</li><li>En diésel, el taller realiza la prueba de retorno y de correcciones por cilindro con un equipo específico; no abras el circuito en casa.</li><li>Si no hay avería, pero hay síntomas leves, un tratamiento de limpieza puede mejorar la pulverización; consulta la guía de limpieza antes de elegir.</li><li>Tras sustituir o limpiar, borra los códigos, repite la lectura de datos en vivo y haz una prueba en carretera.</li></ol>\n<h2>Ejemplo de diagnóstico típico (ilustrativo)</h2><p>Este ejemplo es ilustrativo, no un caso real ni una medición. Un turismo diésel presenta ralentí irregular, algo de humo negro en aceleraciones y un consumo mayor que antes. El filtro de combustible es reciente y no hay fugas visibles.</p><p>En el taller, el escáner muestra una corrección anómala en un cilindro. Al medir el retorno de los inyectores, uno devuelve más combustible que el resto. Se sustituye ese inyector, se codifica en la centralita según el procedimiento del fabricante y se comprueba que el ralentí se estabiliza. Si el resultado hubiera sido normal, se habría mirado la presión del raíl o la entrada de aire.</p><h2>Diferencias entre gasolina, inyección directa y diésel</h2><p>En gasolina de inyección indirecta, los inyectores trabajan a baja presión y la suciedad se acumula sobre todo en la tobera; los síntomas son leves y progresivos. En inyección directa, la presión es mayor y el inyector está expuesto a la combustión, de modo que la carbonilla es más habitual y los fallos de ralentí en frío son típicos.</p><p>En diésel, el sistema de raíl común exige tolerancias muy pequeñas: un inyector con holgura puede devolver mucho combustible, dificultar el arranque y arruinar la presión. Los inyectores piezoeléctricos son más precisos y también más caros, así que el diagnóstico previo compensa. En cualquier caso, un único cilindro con problemas es más probable que un fallo simultáneo de todos.</p><h2>Cuánto cuesta</h2><table class=\"cmp\"><thead><tr><th>Reparación</th><th>Rango orientativo</th><th>Qué influye</th></tr></thead><tbody><tr><td>Diagnóstico con escáner y prueba por cilindro</td><td>40–120 €</td><td>Equipo y tiempo en taller</td></tr><tr><td>Limpieza de inyectores en banco o con equipo</td><td>60–250 €</td><td>Tipo de motor y método</td></tr><tr><td>Inyector de gasolina, unidad</td><td>120–350 €</td><td>Pieza y desmontaje del colector</td></tr><tr><td>Inyector diésel, unidad con codificación</td><td>250–700 €</td><td>Tecnología y programación</td></tr><tr><td>Juego completo de inyectores</td><td>600–1.500 €</td><td>Número de cilindros y marca</td></tr></tbody></table><p>Son rangos orientativos y varían mucho según marca, motor y mano de obra. Pide siempre un presupuesto detallado y pregunta si el inyector se puede reparar en banco antes de sustituirlo.</p><h2>Errores frecuentes</h2><ul><li>Echar aditivos sin diagnosticar antes y esperar que arreglen un inyector averiado.</li><li>Cambiar bujías o bobinas sin identificar el cilindro responsable.</li><li>Sustituir un único inyector diésel sin codificarlo en la centralita.</li><li>Ignorar un humo persistente o un olor a combustible en el aceite, que puede diluirlo y dañar el motor.</li><li>Montar inyectores de baja calidad que dan problemas poco después.</li><li>Intentar desmontar inyectores o tocar el raíl en casa.</li></ul><h2>Cuándo llevarlo al taller</h2><ul><li>Con testigo de motor intermitente o fijo y fallos de encendido.</li><li>Si hay humo negro o blanco persistente, o consumo claramente superior al habitual.</li><li>Ante un ralentí inestable que no mejora con el motor caliente.</li><li>Si el aceite huele a combustible o el nivel sube sin motivo.</li><li>En diésel, si hay arranque difícil, ruido anormal o pérdida de potencia.</li></ul><h2>Seguridad</h2><p>El circuito de inyección trabaja a presión, y en los diésel de raíl común es muy elevada incluso con el motor parado. Una fuga puede proyectar combustible con fuerza y provocar un incendio o heridas. No aflojes racores ni inyectores, y no arranques el motor con el circuito abierto.</p><p>Trabaja con el motor frío y apagado, lejos de llamas y chispas, y no fumes cerca. Si huele a combustible, ventila y llama al taller. Un inyector que gotea puede dañar el catalizador o el filtro de partículas, así que no pospongas la revisión.</p><blockquote class=\"tip\"><strong>Consejo:</strong> Haz una foto del consumo medio y anota cuándo empezó el ralentí irregular: ayuda a que el taller acote el problema.</blockquote>\n<!--ad-slot-2-->",
+  "featured_image_prompt": "Ilustración vectorial propia del sitio generada automáticamente; sin servicios externos.",
+  "schema_faq": [
+    {
+      "question": "¿Cómo sé si el problema es el inyector o la bujía?",
+      "answer": "Ambos producen fallos de encendido. El taller lo distingue intercambiando bobina o bujía entre cilindros: si el fallo se mueve, era el encendido; si se queda en el mismo cilindro, se sospecha del inyector."
+    },
+    {
+      "question": "¿Los aditivos limpian inyectores averiados?",
+      "answer": "No. Pueden ayudar si hay suciedad ligera, pero no reparan un inyector que gotea o con la bobina dañada. Antes de usar nada, confirma el diagnóstico."
+    },
+    {
+      "question": "¿Puede un inyector averiado dañar el catalizador?",
+      "answer": "Sí. Un exceso de combustible sin quemar llega al catalizador y lo recalienta. Por eso conviene actuar pronto ante fallos de encendido."
+    },
+    {
+      "question": "¿Hay que codificar los inyectores nuevos?",
+      "answer": "En muchos motores diésel y algunos de gasolina sí: la centralita necesita conocer sus correcciones. Es un trabajo de taller con el equipo adecuado."
+    },
+    {
+      "question": "¿Qué es el retorno de inyectores en diésel?",
+      "answer": "Parte del combustible vuelve al depósito por un circuito de retorno. Si un inyector devuelve demasiado, está desgastado. La prueba se hace en taller con material específico."
+    },
+    {
+      "question": "¿Puedo conducir con un inyector averiado?",
+      "answer": "Conviene evitarlo. Hay riesgo de dañar catalizador y motor, y de calarse. Si el fallo es leve, limita los trayectos y acude cuanto antes."
+    },
+    {
+      "question": "¿Cada cuánto conviene revisar los inyectores?",
+      "answer": "No hay un intervalo fijo común. Depende del motor y del combustible. Consulta el manual de mantenimiento y repara los síntomas en cuanto aparezcan."
+    }
+  ],
+  "products": [
+    "limpiador de inyectores según tipo de motor",
+    "filtro de combustible según modelo",
+    "escáner OBD2 con datos en vivo"
+  ],
+  "related": [
+    "guia-limpiar-inyectores",
+    "guia-humo-del-escape",
+    "guia-vibraciones-ralenti",
+    "guia-consumo-excesivo-combustible",
+    "guia-tirones-diesel",
+    "p0201",
+    "p0300",
+    "p0301"
+  ],
+  "featured_image": "/img/articulos/guia-guia-inyectores-averiados-sintomas.webp"
+}
