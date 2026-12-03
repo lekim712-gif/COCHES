@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Cierre centralizado, mando y alarma que fallan o saltan solos",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "testigo-puerta-abierta",
     "guia-cambiar-bateria"
   ],
-  "featured_image": "/img/articulos/guia-guia-cierre-centralizado-mando-alarma-fallos.webp"
+  "featured_image": "/img/articulos/guia-guia-cierre-centralizado-mando-alarma-fallos.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }

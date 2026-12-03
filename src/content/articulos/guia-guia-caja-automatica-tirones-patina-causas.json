@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Caja de cambios automática con tirones, que patina o no engrana: causas",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "guia-caja-cambios-ruidos-marchas-rascan",
     "guia-fugas-bajo-el-coche"
   ],
-  "featured_image": "/img/articulos/guia-guia-caja-automatica-tirones-patina-causas.webp"
+  "featured_image": "/img/articulos/guia-guia-caja-automatica-tirones-patina-causas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }

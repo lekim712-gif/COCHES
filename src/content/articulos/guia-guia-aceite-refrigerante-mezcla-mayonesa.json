@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Aceite en el refrigerante y refrigerante en el aceite: la mezcla tipo mayonesa",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "testigo-temperatura-refrigerante",
     "testigo-presion-aceite"
   ],
-  "featured_image": "/img/articulos/guia-guia-aceite-refrigerante-mezcla-mayonesa.webp"
+  "featured_image": "/img/articulos/guia-guia-aceite-refrigerante-mezcla-mayonesa.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }

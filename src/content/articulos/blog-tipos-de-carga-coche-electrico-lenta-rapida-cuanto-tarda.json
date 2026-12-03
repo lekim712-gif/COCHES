@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Tipos de carga del coche eléctrico: lenta, rápida y ultrarrápida, y cuánto tarda cada una",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -58,5 +58,7 @@
     "hibrido-enchufable-o-electrico",
     "guia-cargar-bateria"
   ],
-  "featured_image": "/img/articulos/blog-tipos-de-carga-coche-electrico-lenta-rapida-cuanto-tarda.webp"
+  "featured_image": "/img/articulos/blog-tipos-de-carga-coche-electrico-lenta-rapida-cuanto-tarda.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }

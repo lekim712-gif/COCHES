@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Neumáticos run flat: qué son, cómo funcionan y si merece la pena montarlos",
   "datePublished": "2026-12-02",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -58,5 +58,7 @@
     "testigo-presion-neumaticos",
     "guia-leer-un-neumatico"
   ],
-  "featured_image": "/img/articulos/blog-neumaticos-run-flat-que-son-merece-la-pena.webp"
+  "featured_image": "/img/articulos/blog-neumaticos-run-flat-que-son-merece-la-pena.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }

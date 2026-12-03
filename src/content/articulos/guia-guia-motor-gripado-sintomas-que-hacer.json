@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Motor gripado o con riesgo de gripado: señales, causas, qué hacer y coste",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "testigo-presion-aceite",
     "testigo-temperatura-refrigerante"
   ],
-  "featured_image": "/img/articulos/guia-guia-motor-gripado-sintomas-que-hacer.webp"
+  "featured_image": "/img/articulos/guia-guia-motor-gripado-sintomas-que-hacer.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }

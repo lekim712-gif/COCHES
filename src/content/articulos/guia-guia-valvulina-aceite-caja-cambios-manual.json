@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Aceite de la caja de cambios manual (valvulina): cuándo cambiarlo, síntomas y coste",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "guia-cambio-aceite",
     "guia-fugas-bajo-el-coche"
   ],
-  "featured_image": "/img/articulos/guia-guia-valvulina-aceite-caja-cambios-manual.webp"
+  "featured_image": "/img/articulos/guia-guia-valvulina-aceite-caja-cambios-manual.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }

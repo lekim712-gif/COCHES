@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Charcos profundos y coche en zona inundada: qué hacer y por qué no arrancar si ha entrado agua",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -57,5 +57,7 @@
     "guia-cambio-filtro-aire",
     "seguro-terceros-ampliado-todo-riesgo"
   ],
-  "featured_image": "/img/articulos/blog-coche-zona-inundada-charcos-que-hacer.webp"
+  "featured_image": "/img/articulos/blog-coche-zona-inundada-charcos-que-hacer.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }

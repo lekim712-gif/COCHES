@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Servofreno y bomba de vacío averiados: síntomas, causas y qué hacer",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -54,5 +54,7 @@
     "guia-ruidos-al-frenar",
     "testigo-freno"
   ],
-  "featured_image": "/img/articulos/guia-guia-servofreno-bomba-vacio-averiado-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-servofreno-bomba-vacio-averiado-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }

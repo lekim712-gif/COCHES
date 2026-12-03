@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Batería con start-stop: AGM, EFB o plomo, cuál necesita tu coche y por qué importa",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-03",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -57,5 +57,7 @@
     "testigo-start-stop",
     "guia-bateria-se-descarga-sola"
   ],
-  "featured_image": "/img/articulos/blog-bateria-start-stop-agm-efb-cual-elegir.webp"
+  "featured_image": "/img/articulos/blog-bateria-start-stop-agm-efb-cual-elegir.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-03"
 }
