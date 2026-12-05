@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "range": [
-  "2026-09-05",
-  "2026-12-02"
+  "2026-09-06",
+  "2026-12-03"
  ],
  "queries": [
   {
@@ -89,6 +89,15 @@
   },
   {
    "keys": [
+    "0089"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
     "00a128"
    ],
    "clicks": 0,
@@ -104,6 +113,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 84
+  },
+  {
+   "keys": [
+    "0117 que significa"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
   },
   {
    "keys": [
@@ -200,9 +218,9 @@
     "abs luz encendida"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 59
+   "position": 53
   },
   {
    "keys": [
@@ -260,6 +278,15 @@
   },
   {
    "keys": [
+    "alerta de superficies heladas"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
     "audi code p0299"
    ],
    "clicks": 0,
@@ -284,6 +311,15 @@
    "impressions": 2,
    "ctr": 0,
    "position": 7.5
+  },
+  {
+   "keys": [
+    "audi p0401"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
   },
   {
    "keys": [
@@ -317,9 +353,9 @@
     "averia sistema control de emisiones"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 30
+   "position": 15
   },
   {
    "keys": [
@@ -335,7 +371,16 @@
     "aviso adblue despues de rellenar"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 88.5
+  },
+  {
+   "keys": [
+    "aviso filtro de particulas"
+   ],
+   "clicks": 0,
+   "impressions": 1,
    "ctr": 0,
    "position": 87
   },
@@ -401,6 +446,24 @@
    "impressions": 3,
    "ctr": 0,
    "position": 73.7
+  },
+  {
+   "keys": [
+    "batería se descarga con el auto apagado"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 60.5
+  },
+  {
+   "keys": [
+    "bujias cambio"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
   },
   {
    "keys": [
@@ -494,6 +557,24 @@
   },
   {
    "keys": [
+    "calibrar válvula egr"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
+    "cambiar aceite"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
     "cambiar bujias coche"
    ],
    "clicks": 0,
@@ -521,6 +602,15 @@
   },
   {
    "keys": [
+    "cambio aceite 5w40"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "keys": [
     "cambio de aceite"
    ],
    "clicks": 0,
@@ -542,9 +632,9 @@
     "cambio de aceite de motor"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 5,
    "ctr": 0,
-   "position": 65.5
+   "position": 72.2
   },
   {
    "keys": [
@@ -680,6 +770,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 9
+  },
+  {
+   "keys": [
+    "chevrolet p0107"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
   },
   {
    "keys": [
@@ -869,6 +968,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 51
+  },
+  {
+   "keys": [
+    "citroen p0341"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
   },
   {
    "keys": [
@@ -1169,6 +1277,15 @@
   },
   {
    "keys": [
+    "codigo de falla p0102"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 61.5
+  },
+  {
+   "keys": [
     "codigo de falla p0107"
    ],
    "clicks": 0,
@@ -1280,9 +1397,9 @@
     "codigo de sensor de temperatura"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 6.7
+   "position": 7.3
   },
   {
    "keys": [
@@ -1307,9 +1424,18 @@
     "codigo p0011"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 52.8
+   "position": 46.2
+  },
+  {
+   "keys": [
+    "codigo p0017"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33
   },
   {
    "keys": [
@@ -1802,9 +1928,9 @@
     "codigos eobd"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 57
+   "position": 56.3
   },
   {
    "keys": [
@@ -1856,9 +1982,9 @@
     "como limpiar la valvula egr"
    ],
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 7,
    "ctr": 0,
-   "position": 33
+   "position": 31.3
   },
   {
    "keys": [
@@ -1901,9 +2027,18 @@
     "como limpiar válvula egr"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 59.5
+   "position": 49.3
+  },
+  {
+   "keys": [
+    "como quitar testigo filtro particulas"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
   },
   {
    "keys": [
@@ -1922,6 +2057,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 49
+  },
+  {
+   "keys": [
+    "como se calculan los caballos de un coche"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
   },
   {
    "keys": [
@@ -1973,9 +2117,9 @@
     "correa alternador chirria"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 54.5
+   "position": 57.4
   },
   {
    "keys": [
@@ -2036,9 +2180,9 @@
     "cuanto cuesta mantener un coche al año"
    ],
    "clicks": 0,
-   "impressions": 45,
+   "impressions": 52,
    "ctr": 0,
-   "position": 81.7
+   "position": 80.8
   },
   {
    "keys": [
@@ -2468,9 +2612,9 @@
     "cómo preparar el coche para las vacaciones de verano"
    ],
    "clicks": 0,
-   "impressions": 31,
+   "impressions": 37,
    "ctr": 0,
-   "position": 89.3
+   "position": 89.5
   },
   {
    "keys": [
@@ -2531,9 +2675,9 @@
     "diferencia hibrido y hibrido enchufable"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 80
+   "position": 89
   },
   {
    "keys": [
@@ -3239,6 +3383,15 @@
   },
   {
    "keys": [
+    "dtc p0400 opel"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
+  },
+  {
+   "keys": [
     "dtc p0401 citroen"
    ],
    "clicks": 0,
@@ -3362,6 +3515,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 55
+  },
+  {
+   "keys": [
+    "dtc p0500 renault"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
   },
   {
    "keys": [
@@ -3539,9 +3701,9 @@
     "dtc u0121 ford"
    ],
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 11,
    "ctr": 0,
-   "position": 32.6
+   "position": 34.5
   },
   {
    "keys": [
@@ -3602,9 +3764,9 @@
     "eléctrico o híbrido enchufable"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 33
+   "position": 29.5
   },
   {
    "keys": [
@@ -3620,9 +3782,9 @@
     "encendido por compresion"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 57
+   "position": 57.5
   },
   {
    "keys": [
@@ -3860,6 +4022,15 @@
   },
   {
    "keys": [
+    "eobd/obdii p0638"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
     "eobd2 p0121 sensor/interruptor de posición del pedal/mariposa a - rango/funcionamiento del circuito"
    ],
    "clicks": 0,
@@ -3917,9 +4088,9 @@
     "epc coche"
    ],
    "clicks": 0,
-   "impressions": 53,
+   "impressions": 55,
    "ctr": 0,
-   "position": 56.3
+   "position": 56.6
   },
   {
    "keys": [
@@ -4124,9 +4295,9 @@
     "epc testigo"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 70
+   "position": 69.2
   },
   {
    "keys": [
@@ -4136,6 +4307,15 @@
    "impressions": 6,
    "ctr": 0,
    "position": 49.7
+  },
+  {
+   "keys": [
+    "epc volkswagen español"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
   },
   {
    "keys": [
@@ -4223,9 +4403,9 @@
     "errores vagcom"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
-   "position": 18.8
+   "position": 15.7
   },
   {
    "keys": [
@@ -4325,186 +4505,6 @@
    "impressions": 3,
    "ctr": 0,
    "position": 10.7
-  },
-  {
-   "keys": [
-    "fiat doblo p0238"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 19
-  },
-  {
-   "keys": [
-    "fiat dtc p0115"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "keys": [
-    "fiat dtc p0201"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "keys": [
-    "fiat p0101"
-   ],
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "keys": [
-    "fiat p0105"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 67
-  },
-  {
-   "keys": [
-    "fiat p0113"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 71
-  },
-  {
-   "keys": [
-    "fiat p0115"
-   ],
-   "clicks": 0,
-   "impressions": 7,
-   "ctr": 0,
-   "position": 9.7
-  },
-  {
-   "keys": [
-    "fiat p0115-15"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "keys": [
-    "fiat p0335-29"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 77
-  },
-  {
-   "keys": [
-    "fiat p0403"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "keys": [
-    "fiat/abarth/alfa romeo/lancia error p0101"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "keys": [
-    "fo 238"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 71
-  },
-  {
-   "keys": [
-    "ford dtc p0201:00"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "keys": [
-    "ford dtc p0403:ff"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
-  {
-   "keys": [
-    "ford p0113:00-af"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "keys": [
-    "ford p0183:00-af"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "keys": [
-    "ford p0193-ff"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "keys": [
-    "ford p0193:00-af"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "keys": [
-    "ford p0201-ff"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "keys": [
-    "ford p0201:00"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
   }
  ],
  "pages": [
@@ -4513,97 +4513,97 @@
     "https://obdcodigos.com/codigos/p0101/"
    ],
    "clicks": 4,
-   "impressions": 445,
-   "ctr": 0.009,
-   "position": 13.7
+   "impressions": 452,
+   "ctr": 0.0088,
+   "position": 13.9
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0300/"
    ],
    "clicks": 4,
-   "impressions": 263,
-   "ctr": 0.0152,
-   "position": 23.9
+   "impressions": 266,
+   "ctr": 0.015,
+   "position": 23.8
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/codigos/p2263/"
+   ],
+   "clicks": 3,
+   "impressions": 146,
+   "ctr": 0.0205,
+   "position": 4.9
   },
   {
    "keys": [
     "https://obdcodigos.com/"
    ],
    "clicks": 2,
-   "impressions": 92,
-   "ctr": 0.0217,
-   "position": 11.9
+   "impressions": 97,
+   "ctr": 0.0206,
+   "position": 12.6
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0087/"
    ],
    "clicks": 2,
-   "impressions": 572,
+   "impressions": 576,
    "ctr": 0.0035,
-   "position": 10.6
+   "position": 10.9
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0322/"
    ],
    "clicks": 2,
-   "impressions": 79,
-   "ctr": 0.0253,
-   "position": 18.9
+   "impressions": 81,
+   "ctr": 0.0247,
+   "position": 18.6
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0420/"
    ],
    "clicks": 2,
-   "impressions": 85,
-   "ctr": 0.0235,
-   "position": 16.4
+   "impressions": 87,
+   "ctr": 0.023,
+   "position": 17.6
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0600/"
    ],
    "clicks": 2,
-   "impressions": 801,
+   "impressions": 810,
    "ctr": 0.0025,
    "position": 8.3
-  },
-  {
-   "keys": [
-    "https://obdcodigos.com/codigos/p2263/"
-   ],
-   "clicks": 2,
-   "impressions": 104,
-   "ctr": 0.0192,
-   "position": 5
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0104/"
    ],
    "clicks": 1,
-   "impressions": 55,
-   "ctr": 0.0182,
-   "position": 30.4
+   "impressions": 59,
+   "ctr": 0.0169,
+   "position": 30.2
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0113/"
    ],
    "clicks": 1,
-   "impressions": 205,
-   "ctr": 0.0049,
-   "position": 38.8
+   "impressions": 218,
+   "ctr": 0.0046,
+   "position": 39.7
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0115/"
    ],
    "clicks": 1,
-   "impressions": 203,
+   "impressions": 204,
    "ctr": 0.0049,
    "position": 9.8
   },
@@ -4612,17 +4612,17 @@
     "https://obdcodigos.com/codigos/p0128/"
    ],
    "clicks": 1,
-   "impressions": 62,
-   "ctr": 0.0161,
-   "position": 28
+   "impressions": 68,
+   "ctr": 0.0147,
+   "position": 29.3
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0130/"
    ],
    "clicks": 1,
-   "impressions": 29,
-   "ctr": 0.0345,
+   "impressions": 30,
+   "ctr": 0.0333,
    "position": 46.3
   },
   {
@@ -4639,7 +4639,7 @@
     "https://obdcodigos.com/codigos/p0201/"
    ],
    "clicks": 1,
-   "impressions": 1074,
+   "impressions": 1077,
    "ctr": 0.0009,
    "position": 8.4
   },
@@ -4657,54 +4657,63 @@
     "https://obdcodigos.com/codigos/p0403/"
    ],
    "clicks": 1,
-   "impressions": 607,
+   "impressions": 617,
    "ctr": 0.0016,
-   "position": 10.9
+   "position": 11.3
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0421/"
    ],
    "clicks": 1,
-   "impressions": 28,
-   "ctr": 0.0357,
-   "position": 11.1
+   "impressions": 31,
+   "ctr": 0.0323,
+   "position": 10.9
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0505/"
    ],
    "clicks": 1,
-   "impressions": 38,
-   "ctr": 0.0263,
-   "position": 14
+   "impressions": 42,
+   "ctr": 0.0238,
+   "position": 13.4
   },
   {
    "keys": [
     "https://obdcodigos.com/mantenimiento-guias/guia-borrar-codigos-obd2/"
    ],
    "clicks": 1,
-   "impressions": 133,
-   "ctr": 0.0075,
-   "position": 8.1
+   "impressions": 145,
+   "ctr": 0.0069,
+   "position": 7.9
   },
   {
    "keys": [
     "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-valvula-egr/"
    ],
    "clicks": 1,
-   "impressions": 182,
-   "ctr": 0.0055,
-   "position": 48.5
+   "impressions": 193,
+   "ctr": 0.0052,
+   "position": 48.2
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-precalentamiento/"
    ],
    "clicks": 1,
-   "impressions": 78,
-   "ctr": 0.0128,
+   "impressions": 79,
+   "ctr": 0.0127,
    "position": 9.5
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/autores/revisor-tecnico/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
   },
   {
    "keys": [
@@ -4720,9 +4729,9 @@
     "https://obdcodigos.com/blog/autonomia-coche-electrico-factores/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 47.7
+   "position": 40.5
   },
   {
    "keys": [
@@ -4747,9 +4756,9 @@
     "https://obdcodigos.com/blog/cargador-coche-electrico-en-casa/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 73
+   "position": 60.4
   },
   {
    "keys": [
@@ -4765,18 +4774,18 @@
     "https://obdcodigos.com/blog/cuanto-cuesta-tener-un-coche-al-ano/"
    ],
    "clicks": 0,
-   "impressions": 51,
+   "impressions": 58,
    "ctr": 0,
-   "position": 72.8
+   "position": 73.1
   },
   {
    "keys": [
     "https://obdcodigos.com/blog/escaner-obd2-bluetooth-pantalla-profesional/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 33.5
+   "position": 41.7
   },
   {
    "keys": [
@@ -4792,9 +4801,9 @@
     "https://obdcodigos.com/blog/ficha-tecnica-potencia-par-consumo/"
    ],
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 18,
    "ctr": 0,
-   "position": 45.5
+   "position": 39.5
   },
   {
    "keys": [
@@ -4810,90 +4819,90 @@
     "https://obdcodigos.com/blog/gasolina-o-diesel/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 3.3
+   "position": 16.4
   },
   {
    "keys": [
     "https://obdcodigos.com/blog/hibrido-enchufable-o-electrico/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 6,
    "ctr": 0,
-   "position": 54.3
+   "position": 48.8
   },
   {
    "keys": [
     "https://obdcodigos.com/blog/neumaticos-verano-invierno-4-estaciones/"
    ],
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 17,
    "ctr": 0,
-   "position": 18.1
+   "position": 17
   },
   {
    "keys": [
     "https://obdcodigos.com/blog/preparar-coche-para-el-verano/"
    ],
    "clicks": 0,
-   "impressions": 32,
+   "impressions": 38,
    "ctr": 0,
-   "position": 88.5
+   "position": 88.8
   },
   {
    "keys": [
     "https://obdcodigos.com/blog/preparar-itv-causas-suspenso/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 8
+   "position": 11
   },
   {
    "keys": [
     "https://obdcodigos.com/blog/protocolo-averia-en-carretera/"
    ],
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 9,
    "ctr": 0,
-   "position": 35.7
+   "position": 35
   },
   {
    "keys": [
     "https://obdcodigos.com/blog/renting-leasing-o-compra/"
    ],
    "clicks": 0,
-   "impressions": 22,
+   "impressions": 25,
    "ctr": 0,
-   "position": 52.4
+   "position": 52.9
   },
   {
    "keys": [
     "https://obdcodigos.com/blog/sistemas-ayuda-conduccion-adas/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
-   "position": 24.5
+   "position": 17.7
   },
   {
    "keys": [
     "https://obdcodigos.com/calculadoras/conversor-presion-neumaticos/"
    ],
    "clicks": 0,
-   "impressions": 22,
+   "impressions": 40,
    "ctr": 0,
-   "position": 7.3
+   "position": 6.8
   },
   {
    "keys": [
     "https://obdcodigos.com/calculadoras/mezcla-refrigerante/"
    ],
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 29,
    "ctr": 0,
-   "position": 12.9
+   "position": 9.8
   },
   {
    "keys": [
@@ -4909,61 +4918,61 @@
     "https://obdcodigos.com/codigos/c0035/"
    ],
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 26,
    "ctr": 0,
-   "position": 19.1
+   "position": 15.5
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0011/"
    ],
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 19,
    "ctr": 0,
-   "position": 44.5
+   "position": 43.5
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0016/"
    ],
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 14,
    "ctr": 0,
-   "position": 45.2
+   "position": 46.2
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0017/"
    ],
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 16,
    "ctr": 0,
-   "position": 47
+   "position": 46.3
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0069/"
    ],
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 26,
    "ctr": 0,
-   "position": 15.5
+   "position": 13
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0088/"
    ],
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 30,
    "ctr": 0,
-   "position": 26.7
+   "position": 24.8
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0089/"
    ],
    "clicks": 0,
-   "impressions": 75,
+   "impressions": 77,
    "ctr": 0,
    "position": 35.8
   },
@@ -4990,63 +4999,63 @@
     "https://obdcodigos.com/codigos/p0102/"
    ],
    "clicks": 0,
-   "impressions": 33,
+   "impressions": 43,
    "ctr": 0,
-   "position": 37.9
+   "position": 38
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0105/"
    ],
    "clicks": 0,
-   "impressions": 62,
+   "impressions": 64,
    "ctr": 0,
-   "position": 28
+   "position": 28.7
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0106/"
    ],
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 27,
    "ctr": 0,
-   "position": 6.8
+   "position": 6.4
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0107/"
    ],
    "clicks": 0,
-   "impressions": 35,
+   "impressions": 41,
    "ctr": 0,
-   "position": 48.4
+   "position": 47.2
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0110/"
    ],
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 42,
    "ctr": 0,
-   "position": 19
+   "position": 16.5
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0116/"
    ],
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 29,
    "ctr": 0,
-   "position": 28.5
+   "position": 27.9
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0117/"
    ],
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
-   "position": 23.5
+   "position": 22
   },
   {
    "keys": [
@@ -5062,18 +5071,18 @@
     "https://obdcodigos.com/codigos/p0121/"
    ],
    "clicks": 0,
-   "impressions": 38,
+   "impressions": 40,
    "ctr": 0,
-   "position": 17
+   "position": 16.9
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0122/"
    ],
    "clicks": 0,
-   "impressions": 25,
+   "impressions": 30,
    "ctr": 0,
-   "position": 36.2
+   "position": 36.8
   },
   {
    "keys": [
@@ -5089,18 +5098,18 @@
     "https://obdcodigos.com/codigos/p0132/"
    ],
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 26,
    "ctr": 0,
-   "position": 18.6
+   "position": 17
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0133/"
    ],
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 22,
    "ctr": 0,
-   "position": 37.8
+   "position": 37.4
   },
   {
    "keys": [
@@ -5125,9 +5134,9 @@
     "https://obdcodigos.com/codigos/p0141/"
    ],
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
-   "position": 9.4
+   "position": 8.7
   },
   {
    "keys": [
@@ -5143,9 +5152,9 @@
     "https://obdcodigos.com/codigos/p0183/"
    ],
    "clicks": 0,
-   "impressions": 322,
+   "impressions": 341,
    "ctr": 0,
-   "position": 10.6
+   "position": 10.5
   },
   {
    "keys": [
@@ -5161,9 +5170,9 @@
     "https://obdcodigos.com/codigos/p0230/"
    ],
    "clicks": 0,
-   "impressions": 33,
+   "impressions": 35,
    "ctr": 0,
-   "position": 28.6
+   "position": 28.5
   },
   {
    "keys": [
@@ -5179,117 +5188,117 @@
     "https://obdcodigos.com/codigos/p0235/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 7
+   "position": 7.3
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0236/"
    ],
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 24,
    "ctr": 0,
-   "position": 13.3
+   "position": 11.8
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0237/"
    ],
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 44,
    "ctr": 0,
-   "position": 6.1
+   "position": 6.8
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0243/"
    ],
    "clicks": 0,
-   "impressions": 32,
+   "impressions": 35,
    "ctr": 0,
-   "position": 13.1
+   "position": 12.9
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0299/"
    ],
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 17,
    "ctr": 0,
-   "position": 28.7
+   "position": 25.9
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0305/"
    ],
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 17,
    "ctr": 0,
-   "position": 33.5
+   "position": 34
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0321/"
    ],
    "clicks": 0,
-   "impressions": 29,
+   "impressions": 30,
    "ctr": 0,
-   "position": 20.7
+   "position": 20.4
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0325/"
    ],
    "clicks": 0,
-   "impressions": 52,
+   "impressions": 53,
    "ctr": 0,
-   "position": 51.9
+   "position": 51.2
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0335/"
    ],
    "clicks": 0,
-   "impressions": 208,
+   "impressions": 213,
    "ctr": 0,
-   "position": 21.9
+   "position": 22.7
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0341/"
    ],
    "clicks": 0,
-   "impressions": 81,
+   "impressions": 83,
    "ctr": 0,
-   "position": 29.2
+   "position": 29.5
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0400/"
    ],
    "clicks": 0,
-   "impressions": 56,
+   "impressions": 58,
    "ctr": 0,
-   "position": 45.1
+   "position": 46
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0401/"
    ],
    "clicks": 0,
-   "impressions": 92,
+   "impressions": 95,
    "ctr": 0,
-   "position": 42.8
+   "position": 42.5
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0402/"
    ],
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 55.6
+   "position": 50.3
   },
   {
    "keys": [
@@ -5305,16 +5314,16 @@
     "https://obdcodigos.com/codigos/p0411/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 5,
    "ctr": 0,
-   "position": 48.7
+   "position": 35.8
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0441/"
    ],
    "clicks": 0,
-   "impressions": 48,
+   "impressions": 50,
    "ctr": 0,
    "position": 50.5
   },
@@ -5323,9 +5332,18 @@
     "https://obdcodigos.com/codigos/p0455/"
    ],
    "clicks": 0,
-   "impressions": 59,
+   "impressions": 62,
    "ctr": 0,
-   "position": 36.1
+   "position": 35.1
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/codigos/p0457/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 56
   },
   {
    "keys": [
@@ -5341,99 +5359,99 @@
     "https://obdcodigos.com/codigos/p0500/"
    ],
    "clicks": 0,
-   "impressions": 59,
+   "impressions": 62,
    "ctr": 0,
-   "position": 50.6
+   "position": 50.9
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0507/"
    ],
    "clicks": 0,
-   "impressions": 23,
+   "impressions": 26,
    "ctr": 0,
-   "position": 37.6
+   "position": 39.3
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0562/"
    ],
    "clicks": 0,
-   "impressions": 43,
+   "impressions": 44,
    "ctr": 0,
-   "position": 45.8
+   "position": 46
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0571/"
    ],
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 24,
    "ctr": 0,
-   "position": 26.9
+   "position": 25
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0605/"
    ],
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 12,
    "ctr": 0,
-   "position": 38.6
+   "position": 26.8
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0606/"
    ],
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 25,
    "ctr": 0,
-   "position": 10.5
+   "position": 10.4
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0638/"
    ],
    "clicks": 0,
-   "impressions": 59,
+   "impressions": 73,
    "ctr": 0,
-   "position": 42.7
+   "position": 37.6
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0730/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 11.7
+   "position": 16.3
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p2002/"
    ],
    "clicks": 0,
-   "impressions": 124,
+   "impressions": 125,
    "ctr": 0,
-   "position": 26.2
+   "position": 26.5
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p2279/"
    ],
    "clicks": 0,
-   "impressions": 66,
+   "impressions": 69,
    "ctr": 0,
-   "position": 24.7
+   "position": 24.2
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p2463/"
    ],
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 20,
    "ctr": 0,
-   "position": 20.5
+   "position": 17.9
   },
   {
    "keys": [
@@ -5476,9 +5494,9 @@
     "https://obdcodigos.com/codigos/sistema/sensores-de-temperatura/"
    ],
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 17,
    "ctr": 0,
-   "position": 6.4
+   "position": 6.9
   },
   {
    "keys": [
@@ -5503,9 +5521,18 @@
     "https://obdcodigos.com/codigos/u0121/"
    ],
    "clicks": 0,
-   "impressions": 113,
+   "impressions": 115,
    "ctr": 0,
-   "position": 16.9
+   "position": 17.3
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/codigos/u0140/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
   },
   {
    "keys": [
@@ -5530,9 +5557,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-bateria-se-descarga-sola/"
    ],
    "clicks": 0,
-   "impressions": 37,
+   "impressions": 41,
    "ctr": 0,
-   "position": 47.2
+   "position": 47.6
   },
   {
    "keys": [
@@ -5548,18 +5575,18 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 14,
    "ctr": 0,
-   "position": 34
+   "position": 45.8
   },
   {
    "keys": [
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-bujias/"
    ],
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 23,
    "ctr": 0,
-   "position": 36
+   "position": 38.3
   },
   {
    "keys": [
@@ -5575,9 +5602,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-fusibles/"
    ],
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 10.8
+   "position": 10.7
   },
   {
    "keys": [
@@ -5593,9 +5620,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-coche-se-cala/"
    ],
    "clicks": 0,
-   "impressions": 48,
+   "impressions": 49,
    "ctr": 0,
-   "position": 24.2
+   "position": 23.9
   },
   {
    "keys": [
@@ -5635,30 +5662,39 @@
   },
   {
    "keys": [
+    "https://obdcodigos.com/mantenimiento-guias/guia-datos-congelados-freeze-frame-obd2/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
     "https://obdcodigos.com/mantenimiento-guias/guia-datos-en-vivo-obd2/"
    ],
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 25,
    "ctr": 0,
-   "position": 8.4
+   "position": 8.2
   },
   {
    "keys": [
     "https://obdcodigos.com/mantenimiento-guias/guia-itv-emisiones/"
    ],
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 21,
    "ctr": 0,
-   "position": 35.7
+   "position": 35.6
   },
   {
    "keys": [
     "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-caudalimetro-maf/"
    ],
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 26,
    "ctr": 0,
-   "position": 25.5
+   "position": 27.1
   },
   {
    "keys": [
@@ -5671,12 +5707,21 @@
   },
   {
    "keys": [
+    "https://obdcodigos.com/mantenimiento-guias/guia-ruido-al-girar-volante-causas/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 85
+  },
+  {
+   "keys": [
     "https://obdcodigos.com/mantenimiento-guias/guia-ruido-correa-accesorios/"
    ],
    "clicks": 0,
-   "impressions": 106,
+   "impressions": 107,
    "ctr": 0,
-   "position": 15.2
+   "position": 15.7
   },
   {
    "keys": [
@@ -5728,9 +5773,9 @@
     "https://obdcodigos.com/marcas/grupo-vag/"
    ],
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 10,
    "ctr": 0,
-   "position": 24
+   "position": 21.1
   },
   {
    "keys": [
@@ -5746,70 +5791,115 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 21,
    "ctr": 0,
-   "position": 56.9
+   "position": 56.4
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-adblue/"
    ],
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 31,
    "ctr": 0,
-   "position": 54.8
+   "position": 58.9
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/testigos-tablero/testigo-alerta-fatiga/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/testigos-tablero/testigo-alerta-hielo/"
+   ],
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 7
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
    ],
    "clicks": 0,
-   "impressions": 279,
+   "impressions": 287,
    "ctr": 0,
    "position": 33.5
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/testigos-tablero/testigo-bombilla-fundida/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/testigos-tablero/testigo-cinturon/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-epc/"
    ],
    "clicks": 0,
-   "impressions": 240,
+   "impressions": 247,
    "ctr": 0,
-   "position": 45.9
+   "position": 46.3
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
    "clicks": 0,
-   "impressions": 290,
+   "impressions": 316,
    "ctr": 0,
-   "position": 23.1
+   "position": 24.6
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/testigos-tablero/testigo-frenada-emergencia/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-freno/"
    ],
    "clicks": 0,
-   "impressions": 31,
+   "impressions": 33,
    "ctr": 0,
-   "position": 22
+   "position": 21.3
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-nivel-aceite/"
    ],
    "clicks": 0,
-   "impressions": 104,
+   "impressions": 115,
    "ctr": 0,
-   "position": 42
+   "position": 44
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-presion-aceite/"
    ],
    "clicks": 0,
-   "impressions": 254,
+   "impressions": 264,
    "ctr": 0,
    "position": 15.3
   },
@@ -5818,9 +5908,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-presion-neumaticos/"
    ],
    "clicks": 0,
-   "impressions": 58,
+   "impressions": 60,
    "ctr": 0,
-   "position": 24.9
+   "position": 26.4
   },
   {
    "keys": [
@@ -5925,6 +6015,16 @@
   },
   {
    "keys": [
+    "0089",
+    "https://obdcodigos.com/codigos/p0089/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
     "00a128",
     "https://obdcodigos.com/codigos/p0128/"
    ],
@@ -5942,6 +6042,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 84
+  },
+  {
+   "keys": [
+    "0117 que significa",
+    "https://obdcodigos.com/codigos/p0117/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
   },
   {
    "keys": [
@@ -6049,9 +6159,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 59
+   "position": 53
   },
   {
    "keys": [
@@ -6115,6 +6225,16 @@
   },
   {
    "keys": [
+    "alerta de superficies heladas",
+    "https://obdcodigos.com/testigos-tablero/testigo-alerta-hielo/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
     "audi code p0299",
     "https://obdcodigos.com/codigos/p0299/"
    ],
@@ -6142,6 +6262,16 @@
    "impressions": 2,
    "ctr": 0,
    "position": 7.5
+  },
+  {
+   "keys": [
+    "audi p0401",
+    "https://obdcodigos.com/codigos/p0401/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
   },
   {
    "keys": [
@@ -6179,9 +6309,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-itv-emisiones/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 30
+   "position": 15
   },
   {
    "keys": [
@@ -6199,7 +6329,17 @@
     "https://obdcodigos.com/testigos-tablero/testigo-adblue/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 88.5
+  },
+  {
+   "keys": [
+    "aviso filtro de particulas",
+    "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
    "ctr": 0,
    "position": 87
   },
@@ -6272,6 +6412,26 @@
    "impressions": 3,
    "ctr": 0,
    "position": 73.7
+  },
+  {
+   "keys": [
+    "batería se descarga con el auto apagado",
+    "https://obdcodigos.com/mantenimiento-guias/guia-bateria-se-descarga-sola/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 60.5
+  },
+  {
+   "keys": [
+    "bujias cambio",
+    "https://obdcodigos.com/mantenimiento-guias/guia-cambio-bujias/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
   },
   {
    "keys": [
@@ -6375,6 +6535,26 @@
   },
   {
    "keys": [
+    "calibrar válvula egr",
+    "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-valvula-egr/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
+    "cambiar aceite",
+    "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
     "cambiar bujias coche",
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-bujias/"
    ],
@@ -6405,6 +6585,16 @@
   },
   {
    "keys": [
+    "cambio aceite 5w40",
+    "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "keys": [
     "cambio de aceite",
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
@@ -6429,9 +6619,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 5,
    "ctr": 0,
-   "position": 65.5
+   "position": 72.2
   },
   {
    "keys": [
@@ -6582,6 +6772,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 9
+  },
+  {
+   "keys": [
+    "chevrolet p0107",
+    "https://obdcodigos.com/codigos/p0107/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
   },
   {
    "keys": [
@@ -6792,6 +6992,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 51
+  },
+  {
+   "keys": [
+    "citroen p0341",
+    "https://obdcodigos.com/codigos/p0341/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
   },
   {
    "keys": [
@@ -7125,6 +7335,16 @@
   },
   {
    "keys": [
+    "codigo de falla p0102",
+    "https://obdcodigos.com/codigos/p0102/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 61.5
+  },
+  {
+   "keys": [
     "codigo de falla p0107",
     "https://obdcodigos.com/codigos/p0107/"
    ],
@@ -7249,9 +7469,9 @@
     "https://obdcodigos.com/codigos/sistema/sensores-de-temperatura/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 6.7
+   "position": 7.3
   },
   {
    "keys": [
@@ -7279,9 +7499,19 @@
     "https://obdcodigos.com/codigos/p0011/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 52.8
+   "position": 46.2
+  },
+  {
+   "keys": [
+    "codigo p0017",
+    "https://obdcodigos.com/codigos/p0017/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33
   },
   {
    "keys": [
@@ -7829,9 +8059,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 57
+   "position": 56.3
   },
   {
    "keys": [
@@ -7889,9 +8119,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-valvula-egr/"
    ],
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 7,
    "ctr": 0,
-   "position": 33
+   "position": 31.3
   },
   {
    "keys": [
@@ -7939,9 +8169,19 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-valvula-egr/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 59.5
+   "position": 49.3
+  },
+  {
+   "keys": [
+    "como quitar testigo filtro particulas",
+    "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
   },
   {
    "keys": [
@@ -7962,6 +8202,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 49
+  },
+  {
+   "keys": [
+    "como se calculan los caballos de un coche",
+    "https://obdcodigos.com/blog/ficha-tecnica-potencia-par-consumo/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
   },
   {
    "keys": [
@@ -8019,9 +8269,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-ruido-correa-accesorios/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 54.5
+   "position": 57.4
   },
   {
    "keys": [
@@ -8089,9 +8339,9 @@
     "https://obdcodigos.com/blog/cuanto-cuesta-tener-un-coche-al-ano/"
    ],
    "clicks": 0,
-   "impressions": 45,
+   "impressions": 52,
    "ctr": 0,
-   "position": 81.7
+   "position": 80.8
   },
   {
    "keys": [
@@ -8569,9 +8819,9 @@
     "https://obdcodigos.com/blog/preparar-coche-para-el-verano/"
    ],
    "clicks": 0,
-   "impressions": 31,
+   "impressions": 37,
    "ctr": 0,
-   "position": 89.3
+   "position": 89.5
   },
   {
    "keys": [
@@ -8639,9 +8889,9 @@
     "https://obdcodigos.com/blog/hibrido-enchufable-o-electrico/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 80
+   "position": 89
   },
   {
    "keys": [
@@ -9425,6 +9675,16 @@
   },
   {
    "keys": [
+    "dtc p0400 opel",
+    "https://obdcodigos.com/codigos/p0400/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
+  },
+  {
+   "keys": [
     "dtc p0401 citroen",
     "https://obdcodigos.com/codigos/p0401/"
    ],
@@ -9562,6 +9822,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 55
+  },
+  {
+   "keys": [
+    "dtc p0500 renault",
+    "https://obdcodigos.com/codigos/p0500/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
   },
   {
    "keys": [
@@ -9759,9 +10029,9 @@
     "https://obdcodigos.com/codigos/u0121/"
    ],
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 11,
    "ctr": 0,
-   "position": 32.6
+   "position": 34.5
   },
   {
    "keys": [
@@ -9829,9 +10099,9 @@
     "https://obdcodigos.com/blog/hibrido-enchufable-o-electrico/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 33
+   "position": 29.5
   },
   {
    "keys": [
@@ -9849,9 +10119,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-itv-emisiones/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 57
+   "position": 57.5
   },
   {
    "keys": [
@@ -10125,6 +10395,16 @@
   },
   {
    "keys": [
+    "eobd/obdii p0638",
+    "https://obdcodigos.com/codigos/p0638/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
     "eobd2 p0121 sensor/interruptor de posición del pedal/mariposa a - rango/funcionamiento del circuito",
     "https://obdcodigos.com/codigos/p0121/"
    ],
@@ -10189,9 +10469,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-epc/"
    ],
    "clicks": 0,
-   "impressions": 53,
+   "impressions": 55,
    "ctr": 0,
-   "position": 56.3
+   "position": 56.6
   },
   {
    "keys": [
@@ -10419,9 +10699,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-epc/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 70
+   "position": 69.2
   },
   {
    "keys": [
@@ -10432,6 +10712,16 @@
    "impressions": 6,
    "ctr": 0,
    "position": 49.7
+  },
+  {
+   "keys": [
+    "epc volkswagen español",
+    "https://obdcodigos.com/testigos-tablero/testigo-epc/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
   },
   {
    "keys": [
@@ -10529,9 +10819,9 @@
     "https://obdcodigos.com/marcas/grupo-vag/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
-   "position": 18.8
+   "position": 15.7
   },
   {
    "keys": [
@@ -10895,6 +11185,16 @@
   },
   {
    "keys": [
+    "gasolina o diesel",
+    "https://obdcodigos.com/blog/gasolina-o-diesel/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
     "gm c0305",
     "https://obdcodigos.com/codigos/p0305/"
    ],
@@ -11015,6 +11315,16 @@
   },
   {
    "keys": [
+    "honda dtc p0113",
+    "https://obdcodigos.com/codigos/p0113/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
     "honda dtc p0201",
     "https://obdcodigos.com/codigos/p0201/"
    ],
@@ -11125,6 +11435,16 @@
   },
   {
    "keys": [
+    "hyundai p0113",
+    "https://obdcodigos.com/codigos/p0113/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67
+  },
+  {
+   "keys": [
     "hyundai p0115",
     "https://obdcodigos.com/codigos/p0115/"
    ],
@@ -11165,6 +11485,16 @@
   },
   {
    "keys": [
+    "icono aceite coche",
+    "https://obdcodigos.com/testigos-tablero/testigo-nivel-aceite/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "keys": [
     "icono filtro particulas",
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
@@ -11172,6 +11502,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 7
+  },
+  {
+   "keys": [
+    "imposible arrancar en x km adblue",
+    "https://obdcodigos.com/testigos-tablero/testigo-adblue/"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 84.3
   },
   {
    "keys": [
@@ -11189,9 +11529,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-nivel-aceite/"
    ],
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 46.4
+   "position": 49.5
   },
   {
    "keys": [
@@ -11212,6 +11552,16 @@
    "impressions": 3,
    "ctr": 0,
    "position": 34.7
+  },
+  {
+   "keys": [
+    "itv desfavorable por gases diesel",
+    "https://obdcodigos.com/mantenimiento-guias/guia-itv-emisiones/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67
   },
   {
    "keys": [
@@ -11379,9 +11729,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-caudalimetro-maf/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 42
+   "position": 62.5
   },
   {
    "keys": [
@@ -11389,9 +11739,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-valvula-egr/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 68.3
+   "position": 58.5
   },
   {
    "keys": [
@@ -11459,9 +11809,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-valvula-egr/"
    ],
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 28,
    "ctr": 0,
-   "position": 67.4
+   "position": 67
   },
   {
    "keys": [
@@ -11469,9 +11819,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-valvula-egr/"
    ],
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 38,
    "ctr": 0,
-   "position": 72.1
+   "position": 71.5
   },
   {
    "keys": [
@@ -11502,6 +11852,16 @@
    "impressions": 7,
    "ctr": 0,
    "position": 66.3
+  },
+  {
+   "keys": [
+    "limpieza valvula egr diesel",
+    "https://obdcodigos.com/mantenimiento-guias/guia-limpiar-valvula-egr/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
   },
   {
    "keys": [
@@ -11645,6 +12005,16 @@
   },
   {
    "keys": [
+    "luz epc",
+    "https://obdcodigos.com/testigos-tablero/testigo-epc/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "keys": [
     "luz filtro de particulas",
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
@@ -11659,9 +12029,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 22,
    "ctr": 0,
-   "position": 62.3
+   "position": 62.7
   },
   {
    "keys": [
@@ -11692,6 +12062,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "keys": [
+    "mercedes code p0128",
+    "https://obdcodigos.com/codigos/p0128/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 65
   },
   {
    "keys": [
@@ -11805,6 +12185,16 @@
   },
   {
    "keys": [
+    "neumaticos de invierno y verano",
+    "https://obdcodigos.com/blog/neumaticos-verano-invierno-4-estaciones/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "keys": [
     "neumaticos de verano",
     "https://obdcodigos.com/blog/neumaticos-verano-invierno-4-estaciones/"
    ],
@@ -11812,6 +12202,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 34
+  },
+  {
+   "keys": [
+    "neumáticos cuatro estaciones: ventajas y desventajas",
+    "https://obdcodigos.com/blog/neumaticos-verano-invierno-4-estaciones/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
   },
   {
    "keys": [
@@ -11885,13 +12285,33 @@
   },
   {
    "keys": [
+    "nissan p0102",
+    "https://obdcodigos.com/codigos/p0102/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "keys": [
     "nissan p0115",
     "https://obdcodigos.com/codigos/p0115/"
    ],
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 21,
    "ctr": 0,
    "position": 9.8
+  },
+  {
+   "keys": [
+    "nissan p0122",
+    "https://obdcodigos.com/codigos/p0122/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
   },
   {
    "keys": [
@@ -12229,7 +12649,7 @@
     "https://obdcodigos.com/codigos/p0183/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 7,
    "ctr": 0,
    "position": 10
   },
@@ -12342,6 +12762,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 65
+  },
+  {
+   "keys": [
+    "opel p0400",
+    "https://obdcodigos.com/codigos/p0400/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
   },
   {
    "keys": [
@@ -12489,9 +12919,9 @@
     "https://obdcodigos.com/codigos/p0011/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 40
+   "position": 42.8
   },
   {
    "keys": [
@@ -12535,6 +12965,16 @@
   },
   {
    "keys": [
+    "p0016 ford",
+    "https://obdcodigos.com/codigos/p0016/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
     "p0016 toyota vios",
     "https://obdcodigos.com/codigos/p0016/"
    ],
@@ -12549,9 +12989,9 @@
     "https://obdcodigos.com/codigos/p0017/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 50
+   "position": 55.3
   },
   {
    "keys": [
@@ -12569,7 +13009,7 @@
     "https://obdcodigos.com/codigos/p0017/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
    "position": 41
   },
@@ -12699,9 +13139,9 @@
     "https://obdcodigos.com/codigos/p0087/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 55
+   "position": 47.5
   },
   {
    "keys": [
@@ -12859,9 +13299,9 @@
     "https://obdcodigos.com/codigos/p0087/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 5,
    "ctr": 0,
-   "position": 65.5
+   "position": 61.6
   },
   {
    "keys": [
@@ -12979,9 +13419,9 @@
     "https://obdcodigos.com/codigos/p0089/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 69
+   "position": 67
   },
   {
    "keys": [
@@ -13049,9 +13489,9 @@
     "https://obdcodigos.com/codigos/p0101/"
    ],
    "clicks": 0,
-   "impressions": 42,
+   "impressions": 44,
    "ctr": 0,
-   "position": 12.9
+   "position": 14
   },
   {
    "keys": [
@@ -13115,6 +13555,16 @@
   },
   {
    "keys": [
+    "p0101 hyundai i20 diesel",
+    "https://obdcodigos.com/codigos/p0101/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
     "p0101 iveco daily",
     "https://obdcodigos.com/codigos/p0101/"
    ],
@@ -13149,9 +13599,9 @@
     "https://obdcodigos.com/codigos/p0101/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 45.7
+   "position": 47.3
   },
   {
    "keys": [
@@ -13255,6 +13705,26 @@
   },
   {
    "keys": [
+    "p0101 obdii",
+    "https://obdcodigos.com/codigos/p0101/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "p0101 opel antara",
+    "https://obdcodigos.com/codigos/p0101/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "keys": [
     "p0101 renault master",
     "https://obdcodigos.com/codigos/p0101/"
    ],
@@ -13329,9 +13799,9 @@
     "https://obdcodigos.com/codigos/p0102/"
    ],
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 8,
    "ctr": 0,
-   "position": 56.2
+   "position": 54.4
   },
   {
    "keys": [
@@ -13409,9 +13879,9 @@
     "https://obdcodigos.com/codigos/p0104/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 38
+   "position": 34.8
   },
   {
    "keys": [
@@ -13465,6 +13935,26 @@
   },
   {
    "keys": [
+    "p0104 vw 2.0 tdi",
+    "https://obdcodigos.com/codigos/p0104/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "p0105",
+    "https://obdcodigos.com/codigos/p0105/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
     "p0105 fiat",
     "https://obdcodigos.com/codigos/p0105/"
    ],
@@ -13482,6 +13972,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 65
+  },
+  {
+   "keys": [
+    "p0105 terios",
+    "https://obdcodigos.com/codigos/p0105/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
   },
   {
    "keys": [
@@ -13529,9 +14029,9 @@
     "https://obdcodigos.com/codigos/p0107/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
-   "position": 49.5
+   "position": 47.2
   },
   {
    "keys": [
@@ -13549,9 +14049,9 @@
     "https://obdcodigos.com/codigos/p0107/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 45
+   "position": 43.5
   },
   {
    "keys": [
@@ -13559,9 +14059,9 @@
     "https://obdcodigos.com/codigos/p0107/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 47
+   "position": 46.5
   },
   {
    "keys": [
@@ -13655,13 +14155,23 @@
   },
   {
    "keys": [
+    "p0113 aveo",
+    "https://obdcodigos.com/codigos/p0113/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54
+  },
+  {
+   "keys": [
     "p0113 chevrolet",
     "https://obdcodigos.com/codigos/p0113/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 57
+   "position": 55
   },
   {
    "keys": [
@@ -13769,9 +14279,9 @@
     "https://obdcodigos.com/codigos/p0113/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 58
+   "position": 61.3
   },
   {
    "keys": [
@@ -14045,6 +14555,16 @@
   },
   {
    "keys": [
+    "p0116 vw",
+    "https://obdcodigos.com/codigos/p0116/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "keys": [
     "p0116 vw gol",
     "https://obdcodigos.com/codigos/p0116/"
    ],
@@ -14052,6 +14572,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 47
+  },
+  {
+   "keys": [
+    "p011628",
+    "https://obdcodigos.com/codigos/p0116/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
   },
   {
    "keys": [
@@ -14089,9 +14619,9 @@
     "https://obdcodigos.com/codigos/p0122/"
    ],
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 9,
    "ctr": 0,
-   "position": 47.6
+   "position": 47.1
   },
   {
    "keys": [
@@ -14115,13 +14645,23 @@
   },
   {
    "keys": [
+    "p0122 nissan",
+    "https://obdcodigos.com/codigos/p0122/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "keys": [
     "p0128",
     "https://obdcodigos.com/codigos/p0128/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 51.5
+   "position": 38
   },
   {
    "keys": [
@@ -14135,13 +14675,23 @@
   },
   {
    "keys": [
-    "p0128 dodge",
+    "p0128 chevrolet beat",
     "https://obdcodigos.com/codigos/p0128/"
    ],
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 42
+   "position": 29
+  },
+  {
+   "keys": [
+    "p0128 dodge",
+    "https://obdcodigos.com/codigos/p0128/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 42.5
   },
   {
    "keys": [
@@ -14199,9 +14749,9 @@
     "https://obdcodigos.com/codigos/p0130/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 57.7
+   "position": 55
   },
   {
    "keys": [
@@ -14232,6 +14782,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 37
+  },
+  {
+   "keys": [
+    "p0132 en español",
+    "https://obdcodigos.com/codigos/p0132/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
   },
   {
    "keys": [
@@ -14379,9 +14939,9 @@
     "https://obdcodigos.com/codigos/p0183/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
-   "position": 10.3
+   "position": 10.5
   },
   {
    "keys": [
@@ -14819,9 +15379,9 @@
     "https://obdcodigos.com/codigos/p0230/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 72
+   "position": 60.5
   },
   {
    "keys": [
@@ -14972,6 +15532,16 @@
    "impressions": 30,
    "ctr": 0,
    "position": 33.1
+  },
+  {
+   "keys": [
+    "p0300 00",
+    "https://obdcodigos.com/codigos/p0300/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
   },
   {
    "keys": [
@@ -15175,6 +15745,16 @@
   },
   {
    "keys": [
+    "p0305 code español",
+    "https://obdcodigos.com/codigos/p0305/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "keys": [
     "p030d",
     "https://obdcodigos.com/codigos/p0300/"
    ],
@@ -15182,6 +15762,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 79
+  },
+  {
+   "keys": [
+    "p0321 seat",
+    "https://obdcodigos.com/codigos/p0321/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
   },
   {
    "keys": [
@@ -15279,9 +15869,9 @@
     "https://obdcodigos.com/codigos/p0335/"
    ],
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 14,
    "ctr": 0,
-   "position": 46.5
+   "position": 48.1
   },
   {
    "keys": [
@@ -15305,6 +15895,16 @@
   },
   {
    "keys": [
+    "p0335 dodge",
+    "https://obdcodigos.com/codigos/p0335/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 70
+  },
+  {
+   "keys": [
     "p0335 en español",
     "https://obdcodigos.com/codigos/p0335/"
    ],
@@ -15322,516 +15922,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
-  },
-  {
-   "keys": [
-    "p0335 ford",
-    "https://obdcodigos.com/codigos/p0335/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 60
-  },
-  {
-   "keys": [
-    "p0335 nissan",
-    "https://obdcodigos.com/codigos/p0335/"
-   ],
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 56.5
-  },
-  {
-   "keys": [
-    "p0335 nissan sentra",
-    "https://obdcodigos.com/codigos/p0335/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 92
-  },
-  {
-   "keys": [
-    "p0335 peugeot",
-    "https://obdcodigos.com/codigos/p0335/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 65
-  },
-  {
-   "keys": [
-    "p0335 peugeot partner",
-    "https://obdcodigos.com/codigos/p0335/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 47
-  },
-  {
-   "keys": [
-    "p0335:00",
-    "https://obdcodigos.com/codigos/p0335/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "keys": [
-    "p0341",
-    "https://obdcodigos.com/codigos/p0341/"
-   ],
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 57.7
-  },
-  {
-   "keys": [
-    "p0341 citroen",
-    "https://obdcodigos.com/codigos/p0341/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 67
-  },
-  {
-   "keys": [
-    "p0341 citroën",
-    "https://obdcodigos.com/codigos/p0341/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 62
-  },
-  {
-   "keys": [
-    "p0341 peugeot",
-    "https://obdcodigos.com/codigos/p0341/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 58
-  },
-  {
-   "keys": [
-    "p0400",
-    "https://obdcodigos.com/codigos/p0400/"
-   ],
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 68.5
-  },
-  {
-   "keys": [
-    "p0400 04 opel",
-    "https://obdcodigos.com/codigos/p0400/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 56
-  },
-  {
-   "keys": [
-    "p0400 5 opel",
-    "https://obdcodigos.com/codigos/p0400/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 69
-  },
-  {
-   "keys": [
-    "p0400 opel",
-    "https://obdcodigos.com/codigos/p0400/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 36
-  },
-  {
-   "keys": [
-    "p0400 renault",
-    "https://obdcodigos.com/codigos/p0400/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 54
-  },
-  {
-   "keys": [
-    "p0400 toyota",
-    "https://obdcodigos.com/codigos/p0400/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 60.5
-  },
-  {
-   "keys": [
-    "p0400 toyota auris",
-    "https://obdcodigos.com/codigos/p0400/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 80
-  },
-  {
-   "keys": [
-    "p0400 toyota hilux",
-    "https://obdcodigos.com/codigos/p0400/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 52
-  },
-  {
-   "keys": [
-    "p0401",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 58.6
-  },
-  {
-   "keys": [
-    "p0401 00",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 13
-  },
-  {
-   "keys": [
-    "p0401 1.6 hdi",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 62
-  },
-  {
-   "keys": [
-    "p0401 61",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "keys": [
-    "p0401 audi",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 59
-  },
-  {
-   "keys": [
-    "p0401 chevrolet",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 55
-  },
-  {
-   "keys": [
-    "p0401 fault code maruti suzuki",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 84
-  },
-  {
-   "keys": [
-    "p0401 ford",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 99
-  },
-  {
-   "keys": [
-    "p0401 ford f150",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 56
-  },
-  {
-   "keys": [
-    "p0401 isuzu",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 50
-  },
-  {
-   "keys": [
-    "p0401 peugeot",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 54
-  },
-  {
-   "keys": [
-    "p0401 seat",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 64
-  },
-  {
-   "keys": [
-    "p0401 vw",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 62.5
-  },
-  {
-   "keys": [
-    "p0401-00 range rover",
-    "https://obdcodigos.com/codigos/p0401/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 67
-  },
-  {
-   "keys": [
-    "p0402",
-    "https://obdcodigos.com/codigos/p0402/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 97
-  },
-  {
-   "keys": [
-    "p0403",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 145,
-   "ctr": 0,
-   "position": 10.5
-  },
-  {
-   "keys": [
-    "p0403 audi",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 44.3
-  },
-  {
-   "keys": [
-    "p0403 chevrolet",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 10.3
-  },
-  {
-   "keys": [
-    "p0403 dmax",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "keys": [
-    "p0403 en espanol",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "keys": [
-    "p0403 fault code mahindra",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 36
-  },
-  {
-   "keys": [
-    "p0403 fiat",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 6.3
-  },
-  {
-   "keys": [
-    "p0403 fiat toro",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 8.5
-  },
-  {
-   "keys": [
-    "p0403 ford",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "keys": [
-    "p0403 ford focus",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "keys": [
-    "p0403 hyundai accent",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "keys": [
-    "p0403 isuzu",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 10.5
-  },
-  {
-   "keys": [
-    "p0403 iveco daily",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "keys": [
-    "p0403 mazda 3",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "keys": [
-    "p0403 nissan navara",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 41
-  },
-  {
-   "keys": [
-    "p0403 obd-ii",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "keys": [
-    "p0403 opel",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "keys": [
-    "p0403 peugeot",
-    "https://obdcodigos.com/codigos/p0403/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
   }
  ]
 }
