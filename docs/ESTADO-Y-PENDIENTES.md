@@ -212,3 +212,4 @@ Las fichas nuevas se publican con `noindex` hasta que se marcan como revisadas.
 - 03/12: +4 guías (bomba de combustible, sensor del cigüeñal, inyectores averiados, compresor del aire acondicionado), +2 blog (cambios DSG/CVT/convertidor, GLP autogas) y mejora de las guías de catalizador, embrague, motor recalentado, correa de distribución, humo del escape y pedal de freno blando. 375 artículos.
 
 - 04/12: +4 guías (dirección dura, luces de freno e interruptor del pedal, claxon, sensores de aparcamiento), +2 blog (híbrido HEV, cómo ahorrar en el seguro) y mejora de P0137, P0138, P0191, P0192, P0220 y P0221. 381 artículos.
+- 05/12: +4 guías (radiador pierde agua, modo protección, intercooler y manguitos, purgar circuito de refrigeración), +2 blog (revisiones oficial vs independiente, viscosidad del aceite) y mejora de P0030, P0328, P0343, P0352, P0405 y P0443. 387 artículos.
