@@ -213,3 +213,4 @@ Las fichas nuevas se publican con `noindex` hasta que se marcan como revisadas.
 
 - 04/12: +4 guías (dirección dura, luces de freno e interruptor del pedal, claxon, sensores de aparcamiento), +2 blog (híbrido HEV, cómo ahorrar en el seguro) y mejora de P0137, P0138, P0191, P0192, P0220 y P0221. 381 artículos.
 - 05/12: +4 guías (radiador pierde agua, modo protección, intercooler y manguitos, purgar circuito de refrigeración), +2 blog (revisiones oficial vs independiente, viscosidad del aceite) y mejora de P0030, P0328, P0343, P0352, P0405 y P0443. 387 artículos.
+- 06/12: +4 guías (cremallera de dirección, bomba del limpiaparabrisas, diésel pierde fuerza en subidas, aceite en bujías), +2 blog (aditivos de combustible y aceite, asistencia en carretera y grúa) y mejora de P0456, P0601, P0603, P0607, P0700 y P0715. 393 artículos.
