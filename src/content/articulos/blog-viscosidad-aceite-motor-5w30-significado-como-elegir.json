@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Viscosidad del aceite de motor: qué significa 5W-30, 0W-20 y cómo elegir la correcta",
   "datePublished": "2026-12-05",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-06",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -58,5 +58,7 @@
     "testigo-presion-aceite",
     "guia-mantenimiento-por-kilometros"
   ],
-  "featured_image": "/img/articulos/blog-viscosidad-aceite-motor-5w30-significado-como-elegir.webp"
+  "featured_image": "/img/articulos/blog-viscosidad-aceite-motor-5w30-significado-como-elegir.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-06"
 }

@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Modo protección del motor (limp mode): causas y qué hacer",
   "datePublished": "2026-12-05",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-06",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -53,5 +53,7 @@
     "guia-limpiar-valvula-egr",
     "testigo-turbo"
   ],
-  "featured_image": "/img/articulos/guia-guia-modo-proteccion-motor-limp-mode-causas.webp"
+  "featured_image": "/img/articulos/guia-guia-modo-proteccion-motor-limp-mode-causas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-06"
 }

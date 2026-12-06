@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Claxon o bocina que no suena: causas y soluciones",
   "datePublished": "2026-12-04",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-06",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -51,5 +51,7 @@
     "guia-bateria-se-descarga-sola",
     "preparar-itv-causas-suspenso"
   ],
-  "featured_image": "/img/articulos/guia-guia-claxon-bocina-no-suena.webp"
+  "featured_image": "/img/articulos/guia-guia-claxon-bocina-no-suena.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-06"
 }

@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Fuga en intercooler y manguitos del turbo: síntomas y revisión",
   "datePublished": "2026-12-05",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-06",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -52,5 +52,7 @@
     "guia-datos-en-vivo-obd2",
     "testigo-turbo"
   ],
-  "featured_image": "/img/articulos/guia-guia-intercooler-manguitos-turbo-fuga-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-intercooler-manguitos-turbo-fuga-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-06"
 }

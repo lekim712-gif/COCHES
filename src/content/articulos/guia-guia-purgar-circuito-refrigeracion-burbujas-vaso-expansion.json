@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Purgar el circuito de refrigeración: burbujas y vaso de expansión",
   "datePublished": "2026-12-05",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-06",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -53,5 +53,7 @@
     "guia-aceite-refrigerante-mezcla-mayonesa",
     "testigo-nivel-refrigerante"
   ],
-  "featured_image": "/img/articulos/guia-guia-purgar-circuito-refrigeracion-burbujas-vaso-expansion.webp"
+  "featured_image": "/img/articulos/guia-guia-purgar-circuito-refrigeracion-burbujas-vaso-expansion.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-06"
 }

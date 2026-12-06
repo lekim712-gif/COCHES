@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Luces de freno que no se encienden o se quedan encendidas",
   "datePublished": "2026-12-04",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-06",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -53,5 +53,7 @@
     "guia-multimetro-sensores",
     "guia-pedal-freno-blando"
   ],
-  "featured_image": "/img/articulos/guia-guia-luces-freno-no-funcionan-interruptor-pedal.webp"
+  "featured_image": "/img/articulos/guia-guia-luces-freno-no-funcionan-interruptor-pedal.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-06"
 }

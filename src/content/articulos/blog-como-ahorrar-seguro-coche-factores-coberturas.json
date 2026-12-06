@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Cómo ahorrar en el seguro del coche sin perder coberturas importantes",
   "datePublished": "2026-12-04",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-06",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -57,5 +57,7 @@
     "cuanto-cuesta-tener-un-coche-al-ano",
     "guia-kit-emergencia"
   ],
-  "featured_image": "/img/articulos/blog-como-ahorrar-seguro-coche-factores-coberturas.webp"
+  "featured_image": "/img/articulos/blog-como-ahorrar-seguro-coche-factores-coberturas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-06"
 }

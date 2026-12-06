@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Dirección dura o con holgura: causas y qué hacer",
   "datePublished": "2026-12-04",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-06",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -52,5 +52,7 @@
     "guia-alineacion-equilibrado-ruedas-cuando",
     "guia-vibraciones-volante"
   ],
-  "featured_image": "/img/articulos/guia-guia-direccion-dura-asistida-causas.webp"
+  "featured_image": "/img/articulos/guia-guia-direccion-dura-asistida-causas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-06"
 }
