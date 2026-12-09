@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Limpieza interior del coche: tapicería, plásticos y olores sin estropear nada",
   "datePublished": "2026-12-07",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-09",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -58,5 +58,7 @@
     "vender-tu-coche-que-hacer-antes",
     "guia-olor-a-gasolina"
   ],
-  "featured_image": "/img/articulos/blog-limpieza-interior-coche-tapiceria-olores-guia.webp"
+  "featured_image": "/img/articulos/blog-limpieza-interior-coche-tapiceria-olores-guia.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-09"
 }

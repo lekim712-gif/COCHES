@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Coche que se calienta en atascos y semáforos: causas y solución",
   "datePublished": "2026-12-08",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-09",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -56,5 +56,7 @@
     "guia-comprobar-nivel-refrigerante",
     "testigo-temperatura-refrigerante"
   ],
-  "featured_image": "/img/articulos/guia-guia-coche-se-calienta-en-atascos-causas.webp"
+  "featured_image": "/img/articulos/guia-guia-coche-se-calienta-en-atascos-causas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-09"
 }

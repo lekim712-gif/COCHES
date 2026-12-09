@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "El coche pierde líquido de frenos: fuga, causas y qué hacer",
   "datePublished": "2026-12-07",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-09",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -52,5 +52,7 @@
     "testigo-freno",
     "testigo-abs"
   ],
-  "featured_image": "/img/articulos/guia-guia-pierde-liquido-de-frenos-fuga-causas.webp"
+  "featured_image": "/img/articulos/guia-guia-pierde-liquido-de-frenos-fuga-causas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-09"
 }

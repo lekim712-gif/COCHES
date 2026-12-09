@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Franquicia del seguro de coche: cómo funciona y cómo elegir la que te conviene",
   "datePublished": "2026-12-07",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-09",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -58,5 +58,7 @@
     "asistencia-en-carretera-grua-que-cubre-el-seguro",
     "cuanto-cuesta-tener-un-coche-al-ano"
   ],
-  "featured_image": "/img/articulos/blog-franquicia-seguro-coche-como-funciona-como-elegir.webp"
+  "featured_image": "/img/articulos/blog-franquicia-seguro-coche-como-funciona-como-elegir.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-09"
 }

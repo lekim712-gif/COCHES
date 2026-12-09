@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Cómo planificar un viaje largo en coche eléctrico: paradas, carga y margen de autonomía",
   "datePublished": "2026-12-08",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-09",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -58,5 +58,7 @@
     "bateria-coche-electrico-degradacion-cuidados",
     "viaje-largo-en-coche-descansos-fatiga"
   ],
-  "featured_image": "/img/articulos/blog-planificar-viaje-largo-coche-electrico-paradas-carga.webp"
+  "featured_image": "/img/articulos/blog-planificar-viaje-largo-coche-electrico-paradas-carga.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-09"
 }

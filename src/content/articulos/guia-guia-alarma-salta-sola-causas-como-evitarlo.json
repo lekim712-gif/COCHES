@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "La alarma del coche salta sola: causas y cómo evitarlo",
   "datePublished": "2026-12-07",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-09",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -52,5 +52,7 @@
     "testigo-inmovilizador",
     "testigo-bateria"
   ],
-  "featured_image": "/img/articulos/guia-guia-alarma-salta-sola-causas-como-evitarlo.webp"
+  "featured_image": "/img/articulos/guia-guia-alarma-salta-sola-causas-como-evitarlo.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-09"
 }
