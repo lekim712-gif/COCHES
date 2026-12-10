@@ -49,8 +49,8 @@
     "guia-vibraciones-ralenti",
     "guia-coche-pierde-potencia",
     "testigo-epc",
-    "codigo-p0121",
-    "codigo-p0122"
+    "p0121",
+    "p0122"
   ],
   "featured_image": "/img/articulos/guia-guia-acelerador-electronico-no-responde-pedal-mariposa-sintomas.webp"
 }
