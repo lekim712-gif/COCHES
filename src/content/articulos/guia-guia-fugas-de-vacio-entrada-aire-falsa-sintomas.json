@@ -1,0 +1,56 @@
+{
+  "type": "guia",
+  "name": "Fugas de vacío y entrada de aire falsa: síntomas y cómo encontrarlas",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "review_status": "draft-ia",
+  "generated_by": "Claude (redactada en sesión de trabajo)",
+  "seo": {
+    "meta_title": "Fugas de vacío y aire falso: síntomas y diagnóstico",
+    "meta_description": "Una entrada de aire falsa causa ralentí inestable, mezcla pobre y silbidos. Cómo encontrar fugas de vacío paso a paso, coste orientativo en € y cuándo ir al taller.",
+    "slug": "guia-fugas-de-vacio-entrada-aire-falsa-sintomas"
+  },
+  "content_html": "<h1>Fugas de vacío y entrada de aire falsa: síntomas y cómo encontrarlas</h1>\n<p class=\"intro\">Cuando el motor aspira aire que no pasa por el caudalímetro, la centralita calcula mal la mezcla y aparecen síntomas confusos: ralentí inestable, tirones y mezcla pobre. Esta guía explica qué es una entrada de aire falsa, cómo localizarla sin dañar nada y cuánto suele costar repararla.</p>\n<h2>Ficha técnica</h2>\n<table class=\"ficha\"><tbody><tr><th scope=\"row\">Gravedad del fallo</th><td>Media: el coche circula, pero consume más y puede dañar el catalizador</td></tr><tr><th scope=\"row\">Sistemas afectados</th><td>Admisión, tubos de vacío, servofreno, EGR y mezcla</td></tr><tr><th scope=\"row\">Coste estimado de taller</th><td>10–400 € según el punto de fuga</td></tr><tr><th scope=\"row\">Herramientas necesarias</th><td>Escáner OBD2, linterna, limpiador de contactos y manual del fabricante</td></tr></tbody></table>\n<!--ad-slot-1-->\n<h2>Síntomas habituales</h2><ul><li>Ralentí inestable, que sube y baja o se corta al parar.</li><li>Silbido o aspiración audible en el vano motor al ralentí.</li><li>Código de mezcla pobre (bancos 1 o 2) y testigo de motor encendido.</li><li>Corrección de combustible muy alta en los datos en vivo.</li><li>Pedal de freno duro o con menos asistencia.</li><li>Tirones al acelerar suave y consumo algo mayor.</li></ul>\n<h2>Causas principales</h2><ul><li>Tubo de vacío agrietado, endurecido o desconectado.</li><li>Junta del colector de admisión que ya no sella.</li><li>Manguito de admisión roto entre caudalímetro y mariposa.</li><li>Latiguillo del servofreno o su válvula antirretorno dañados.</li><li>Válvula EGR, PCV o purga del cánister con fugas internas.</li><li>Tapón de aceite o varilla mal colocados en motores con respiradero cerrado.</li></ul>\n<h2>Qué es una entrada de aire falsa y por qué desajusta la mezcla</h2><p>El aire que mide el caudalímetro es el que la centralita usa para dosificar combustible. Si en la admisión entra aire por un punto posterior a ese medidor, el motor recibe más oxígeno del que se ha contabilizado, la mezcla se empobrece y la centralita corrige a ciegas. A ralentí el efecto se nota más, porque el caudal total es pequeño y una fuga pequeña pesa mucho en proporción.</p><p>Por eso las fugas de vacío suelen mejorar un poco al acelerar y empeorar al soltar el pedal. Esta guía se centra en detectar esas fugas; para limpiar la mariposa consulta la guía correspondiente y para el ralentí inestable en general, la de vibraciones en ralentí.</p><h2>Tabla: dónde puede estar la fuga y cómo se nota</h2><table class=\"cmp\"><thead><tr><th>Zona</th><th>Cómo se nota</th><th>Pista adicional</th></tr></thead><tbody><tr><td>Tubo de vacío fino</td><td>Ralentí irregular y silbido débil</td><td>Se oye mejor con el capó abierto</td></tr><tr><td>Junta del colector</td><td>Mezcla pobre y ralentí inestable</td><td>Mejora si se tapa con un poco de spray con cuidado</td></tr><tr><td>Manguito de admisión</td><td>Tirones al acelerar y código de mezcla</td><td>Grieta visible al doblar el manguito</td></tr><tr><td>Servofreno y latiguillo</td><td>Pedal duro, ralentí que cae al frenar</td><td>Silbido al pisar el pedal</td></tr><tr><td>EGR o PCV</td><td>Ralentí inestable con motor caliente</td><td>Cambia al desconectar la válvula</td></tr><tr><td>Cánister de gases</td><td>Ralentí irregular tras repostar</td><td>Código de evaporativas</td></tr></tbody></table><h2>Árbol de decisión para localizar la fuga</h2><ol><li>Lee la memoria de averías y los datos en vivo. Mezcla pobre en ambos bancos apunta a una fuga común; en uno solo, a una fuga cercana a esa culata.</li><li>Observa la corrección de combustible al ralentí y a unas 2.500 rpm: si es alta en ralentí y mejora al subir, es típica de entrada de aire falsa.</li><li>Inspecciona visualmente tubos y manguitos con el motor frío, buscando grietas, terminales sueltos y marcas de roce.</li><li>Escucha con el motor al ralentí: un silbido suave cerca del colector o del servofreno delata el punto.</li><li>Si el pedal de freno está duro, revisa antes el latiguillo y la válvula antirretorno del servofreno.</li><li>Pide una prueba de humo en taller: es el método más seguro para ver por dónde se escapa el humo sin dañar nada.</li><li>Si nada aparece y el código persiste, revisa el caudalímetro y la mariposa antes de sustituir ninguna pieza grande.</li></ol>\n<h2>Cómo buscar la fuga paso a paso</h2><ol><li>Con el motor frío y apagado, abre el capó y busca tubos finos de goma desconectados o muy resecos.</li><li>Revisa el manguito grande de admisión entre el filtro, el caudalímetro y la mariposa, y las abrazaderas.</li><li>Arranca y escucha al ralentí: un silbido o aspiración local ayuda a acotar la zona.</li><li>Con el escáner, anota la corrección de combustible a ralentí y a régimen medio.</li><li>Desconecta uno a uno los tubos finos con el motor parado y comprueba que no están agrietados en el extremo.</li><li>Comprueba el pedal del freno con el motor parado: tras varias pulsaciones debe quedar duro y, al arrancar, bajar un poco.</li><li>Evita pulverizar productos inflamables con el motor en marcha; es peligroso por el riesgo de incendio.</li><li>Si sospechas de la junta del colector, deja que el taller haga una prueba de humo con presión controlada.</li><li>Tras reparar, borra códigos y conduce unos kilómetros para que la centralita recalcule los ajustes.</li></ol>\n<h2>Cuánto cuesta</h2><table class=\"cmp\"><thead><tr><th>Intervención</th><th>Rango orientativo</th><th>Qué influye</th></tr></thead><tbody><tr><td>Prueba de humo en taller</td><td>40–100 €</td><td>Equipo y tiempo</td></tr><tr><td>Tubo de vacío o conector</td><td>10–60 €</td><td>Longitud y accesibilidad</td></tr><tr><td>Manguito de admisión</td><td>40–200 €</td><td>Con sensores o sin ellos</td></tr><tr><td>Latiguillo o válvula de servofreno</td><td>30–150 €</td><td>Acceso y modelo</td></tr><tr><td>Junta del colector de admisión</td><td>120–400 €</td><td>Mano de obra</td></tr><tr><td>Limpieza de EGR o PCV</td><td>60–200 €</td><td>Método</td></tr></tbody></table><p>Son rangos orientativos en España y dependen del modelo y del taller. Pide presupuesto desglosado.</p><h2>Errores frecuentes</h2><ul><li>Cambiar el caudalímetro o la sonda lambda sin buscar antes una fuga de aire.</li><li>Pulverizar gasolina o spray inflamable con el motor encendido.</li><li>Apretar de más una abrazadera de plástico y agrietar el manguito.</li><li>Borrar el código sin reparar nada y esperar que no vuelva.</li><li>Usar tubo de goma genérico que no soporta la temperatura del motor.</li></ul><h2>Cuándo llevarlo al taller</h2><ul><li>Si el pedal de freno queda duro o la asistencia es débil.</li><li>Cuando no localizas la fuga tras revisar tubos y manguitos.</li><li>Si el motor se cala al parar o pierde fuerza.</li><li>Cuando el código de mezcla pobre persiste tras reparar.</li><li>Si sospechas de la junta del colector de admisión.</li></ul><h2>Seguridad</h2><p>No pulverices líquidos inflamables con el motor en marcha ni busques fugas con una llama: el riesgo de incendio es real. Con el motor caliente, evita tocar el colector, el escape o las poleas. Si el servofreno pierde asistencia, el pedal exige más fuerza: no conduzcas en ese estado más allá de lo imprescindible y evita las autovías hasta repararlo.</p>\n<!--ad-slot-2-->",
+  "featured_image_prompt": "Ilustración vectorial propia del sitio generada automáticamente; sin servicios externos.",
+  "schema_faq": [
+    {
+      "question": "¿Qué es una entrada de aire falsa?",
+      "answer": "Es aire que entra en la admisión por un punto posterior al caudalímetro, sin que la centralita lo mida, y empobrece la mezcla."
+    },
+    {
+      "question": "¿Una fuga de vacío enciende el testigo de motor?",
+      "answer": "Sí, es habitual que genere códigos de mezcla pobre y encienda el testigo cuando la corrección de combustible se sale de rango."
+    },
+    {
+      "question": "¿Por qué mejora el ralentí al acelerar?",
+      "answer": "Porque con más caudal de aire la fuga pesa proporcionalmente menos; por eso el síntoma es más claro al ralentí."
+    },
+    {
+      "question": "¿Puede dañar el catalizador?",
+      "answer": "Una mezcla pobre sostenida eleva temperaturas y puede acabar afectándolo, por eso conviene repararla pronto."
+    },
+    {
+      "question": "¿Cómo se distingue de un caudalímetro sucio?",
+      "answer": "Con el escáner: un caudalímetro sucio da lecturas bajas a todo régimen; una fuga afecta sobre todo al ralentí. Una prueba de humo lo confirma."
+    },
+    {
+      "question": "¿Es seguro seguir conduciendo?",
+      "answer": "Para trayectos cortos y con cuidado suele serlo, pero si el servofreno pierde asistencia no conviene circular."
+    }
+  ],
+  "products": [
+    "escáner obd2 bluetooth elm327",
+    "tubo de vacío de silicona",
+    "limpiador de contactos eléctricos"
+  ],
+  "related": [
+    "guia-limpiar-mariposa",
+    "guia-limpiar-caudalimetro-maf",
+    "guia-vibraciones-ralenti",
+    "guia-servofreno-bomba-vacio-averiado-sintomas",
+    "codigo-p0171",
+    "codigo-p0172",
+    "testigo-motor"
+  ],
+  "featured_image": "/img/articulos/guia-guia-fugas-de-vacio-entrada-aire-falsa-sintomas.webp"
+}

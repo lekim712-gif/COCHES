@@ -1,0 +1,56 @@
+{
+  "type": "guia",
+  "name": "Acelerador electrónico que no responde: pedal, mariposa y síntomas",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "review_status": "draft-ia",
+  "generated_by": "Claude (redactada en sesión de trabajo)",
+  "seo": {
+    "meta_title": "Acelerador electrónico que no responde: causas",
+    "meta_description": "El pedal no responde o el coche acelera a tirones: fallo de pedal, mariposa motorizada o cableado. Árbol de decisión, coste orientativo en € y seguridad al conducir.",
+    "slug": "guia-acelerador-electronico-no-responde-pedal-mariposa-sintomas"
+  },
+  "content_html": "<h1>Acelerador electrónico que no responde: pedal, mariposa y síntomas</h1>\n<p class=\"intro\">En un acelerador electrónico no hay cable: el pedal manda una señal y la centralita abre la mariposa. Cuando algo falla, el coche puede no responder, acelerar a tirones o entrar en modo de emergencia. Esta guía explica cómo distinguir pedal, mariposa y cableado, y qué hacer con seguridad.</p>\n<h2>Ficha técnica</h2>\n<table class=\"ficha\"><tbody><tr><th scope=\"row\">Gravedad del fallo</th><td>Alta: la respuesta errática puede ser peligrosa al conducir</td></tr><tr><th scope=\"row\">Sistemas afectados</th><td>Pedal del acelerador, mariposa motorizada, cableado y centralita</td></tr><tr><th scope=\"row\">Coste estimado de taller</th><td>30–700 € según el componente</td></tr><tr><th scope=\"row\">Herramientas necesarias</th><td>Escáner OBD2 con datos en vivo, multímetro y manual del fabricante</td></tr></tbody></table>\n<!--ad-slot-1-->\n<h2>Síntomas habituales</h2><ul><li>El pedal se pisa pero el motor responde tarde o no responde.</li><li>Aceleración a tirones o respuesta intermitente.</li><li>Ralentí inestable o con el motor a un régimen fijo y bajo.</li><li>Testigo de motor, EPC o de limitación de potencia encendido.</li><li>Modo de emergencia con revoluciones limitadas.</li><li>El coche acelera menos de lo que pides o se queda «pegado» a un régimen.</li></ul>\n<h2>Causas principales</h2><ul><li>Potenciómetro del pedal desgastado o con una pista defectuosa.</li><li>Mariposa motorizada con hollín que atasca el movimiento.</li><li>Motor de la mariposa o sensor de posición averiados.</li><li>Conector con humedad, falso contacto o cable con la cubierta dañada.</li><li>Aprendizaje de la mariposa perdido tras cambiar batería o pieza.</li><li>Fallo en la alimentación o masa de sensores, o centralita en casos raros.</li></ul>\n<h2>Cómo funciona el acelerador electrónico</h2><p>El pedal lleva dos pistas de sensor que se comparan entre sí para que la centralita detecte incoherencias. Con esa información, la centralita ordena a un pequeño motor eléctrico la apertura de la mariposa. Un sensor adicional en la mariposa confirma su posición real. Si la posición pedida y la real no coinciden dentro de unos márgenes, la centralita limita la potencia y enciende un testigo para protegerte.</p><p>Esta guía trata la respuesta del acelerador. Para limpiar la mariposa, consulta la guía específica de limpieza; para el modo de protección, la guía de limp mode.</p><h2>Tabla: síntoma, causa probable y pista</h2><table class=\"cmp\"><thead><tr><th>Cómo se comporta</th><th>Causa probable</th><th>Pista adicional</th></tr></thead><tbody><tr><td>No responde al pisar el pedal</td><td>Pedal o alimentación</td><td>Las dos pistas no coinciden en el escáner</td></tr><tr><td>Tirones solo en una zona del recorrido</td><td>Pista del pedal desgastada</td><td>Fallo repetible en la misma posición</td></tr><tr><td>Ralentí bajo o irregular</td><td>Mariposa sucia</td><td>Mejora tras limpiarla y reaprender</td></tr><tr><td>Régimen limitado y testigo EPC</td><td>Modo de emergencia</td><td>Código de correlación pedal-mariposa</td></tr><tr><td>Falla con humedad o al mover el cable</td><td>Conector o mazo</td><td>Cambia al mover el conector</td></tr><tr><td>Mal tras cambiar la batería</td><td>Aprendizaje perdido</td><td>Se corrige con el procedimiento del fabricante</td></tr></tbody></table><h2>Árbol de decisión: del síntoma a la causa</h2><ol><li>Lee los códigos con el escáner. Un código del pedal, de la mariposa o de correlación entre ambos orienta de inmediato.</li><li>Con contacto y motor parado, mueve el pedal despacio y observa las dos pistas: deben seguir una proporción coherente, sin saltos ni caídas.</li><li>Si una pista falla en un punto concreto del recorrido, sospecha del pedal.</li><li>Si el pedal está bien, compara la posición pedida y la real de la mariposa: si no la sigue, revisa suciedad y el motor de la mariposa.</li><li>Comprueba conectores y alimentación de sensores con el multímetro: referencia, masa y señal.</li><li>Si tras una reparación persiste, realiza el aprendizaje de la mariposa que indique el fabricante.</li><li>Si todo es correcto, el taller debe revisar el mazo y valorar la centralita como último recurso.</li></ol>\n<h2>Qué comprobar paso a paso</h2><ol><li>Anota los testigos encendidos y el comportamiento exacto: dónde del recorrido falla, en frío o en caliente.</li><li>Lee y guarda los códigos antes de borrarlos con un escáner OBD2.</li><li>Con contacto y motor parado, mueve el pedal despacio y observa las dos pistas en datos en vivo.</li><li>Comprueba que no haya objetos, alfombrillas ni suciedad bajo el pedal que limiten su recorrido.</li><li>Inspecciona el conector del pedal y el de la mariposa en busca de humedad, verdín o terminales flojos.</li><li>Con el motor apagado, mira el cuerpo de la mariposa sin forzarla con la mano si es motorizada.</li><li>Si hay hollín, limpia con producto adecuado y sigue el procedimiento de aprendizaje indicado por el fabricante.</li><li>Si cambiaste la batería, comprueba si es necesario un aprendizaje con el escáner.</li><li>Si el problema continúa, no sigas probando en carretera: lleva el coche al taller.</li></ol>\n<h2>Cuánto cuesta</h2><table class=\"cmp\"><thead><tr><th>Intervención</th><th>Rango orientativo</th><th>Qué influye</th></tr></thead><tbody><tr><td>Diagnóstico con escáner</td><td>30–100 €</td><td>Tiempo y equipo</td></tr><tr><td>Limpieza y aprendizaje de mariposa</td><td>50–180 €</td><td>Accesibilidad y programación</td></tr><tr><td>Pedal del acelerador</td><td>80–350 €</td><td>Pieza y modelo</td></tr><tr><td>Mariposa motorizada</td><td>150–600 €</td><td>Pieza y programación</td></tr><tr><td>Reparación de conector o mazo</td><td>40–250 €</td><td>Tiempo de diagnóstico</td></tr><tr><td>Revisión de centralita</td><td>200–700 €</td><td>Reparación o sustitución</td></tr></tbody></table><p>Son rangos orientativos en España, sujetos a modelo, zona y taller.</p><h2>Errores frecuentes</h2><ul><li>Cambiar la mariposa sin comprobar el pedal ni el cableado.</li><li>Forzar la mariposa con el dedo con contacto dado, con riesgo de dañar el motor.</li><li>Borrar códigos y seguir circulando con respuesta irregular.</li><li>Olvidar el aprendizaje tras sustituir una pieza.</li><li>Usar un pedal de referencia distinta aunque el conector coincida.</li></ul><h2>Cuándo llevarlo al taller</h2><ul><li>Cuando el coche no responde o responde a tirones, aunque sea de forma intermitente.</li><li>Si hay modo de emergencia o testigo de limitación de potencia.</li><li>Tras limpiar la mariposa si el síntoma persiste.</li><li>Si el fallo cambia con la humedad o al mover un cable.</li><li>Si necesitas un escáner de marca para el aprendizaje.</li></ul><h2>Seguridad</h2><p>Una aceleración errática es un riesgo real: puede dejarte sin respuesta en un cruce o sin potencia en una incorporación. Si el coche no responde, señaliza, reduce con calma y detente en un lugar seguro. No sigas circulando por autovía ni adelantes con un acelerador que falla. Si el motor se queda acelerado sin soltar el pedal, pisa el freno con firmeza, pon el punto muerto y detente; no apagues el contacto con el coche en movimiento si bloquea la dirección.</p>\n<!--ad-slot-2-->",
+  "featured_image_prompt": "Ilustración vectorial propia del sitio generada automáticamente; sin servicios externos.",
+  "schema_faq": [
+    {
+      "question": "¿Qué diferencia hay entre un fallo de pedal y uno de mariposa?",
+      "answer": "El pedal falla en la señal que envías; la mariposa, en la respuesta del motor. El escáner permite comparar posición pedida y real."
+    },
+    {
+      "question": "¿Puedo limpiar yo la mariposa?",
+      "answer": "Sí, siguiendo la guía específica y el procedimiento del fabricante, sin forzar el mecanismo motorizado."
+    },
+    {
+      "question": "¿Por qué se enciende un testigo con forma de coche o EPC?",
+      "answer": "Es el aviso de limitación de potencia: la centralita detecta una incoherencia entre pedal y mariposa."
+    },
+    {
+      "question": "¿Hace falta un aprendizaje tras cambiar la mariposa?",
+      "answer": "Normalmente sí: la centralita debe reaprender los topes. Según el manual del fabricante."
+    },
+    {
+      "question": "¿Se puede conducir con el acelerador intermitente?",
+      "answer": "No es recomendable: el riesgo de pérdida de respuesta en un momento crítico es alto."
+    },
+    {
+      "question": "¿La batería puede provocar este síntoma?",
+      "answer": "Una batería débil o un cambio reciente puede alterar el aprendizaje o la alimentación de sensores."
+    }
+  ],
+  "products": [
+    "escáner obd2 bluetooth elm327",
+    "limpiador de mariposa y admisión",
+    "multímetro digital automotriz"
+  ],
+  "related": [
+    "guia-limpiar-mariposa",
+    "guia-modo-proteccion-motor-limp-mode-causas",
+    "guia-vibraciones-ralenti",
+    "guia-coche-pierde-potencia",
+    "testigo-epc",
+    "codigo-p0121",
+    "codigo-p0122"
+  ],
+  "featured_image": "/img/articulos/guia-guia-acelerador-electronico-no-responde-pedal-mariposa-sintomas.webp"
+}

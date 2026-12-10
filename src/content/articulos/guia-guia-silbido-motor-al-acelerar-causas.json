@@ -1,0 +1,60 @@
+{
+  "type": "guia",
+  "name": "Silbido del motor al acelerar: causas y cómo localizarlo",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "review_status": "draft-ia",
+  "generated_by": "Claude (redactada en sesión de trabajo)",
+  "seo": {
+    "meta_title": "Silbido del motor al acelerar: causas y qué revisar",
+    "meta_description": "Oyes un silbido que sube y baja con el acelerador: puede ser correa, fuga de aire, turbo o escape. Árbol de decisión, coste orientativo en € y cuándo ir al taller.",
+    "slug": "guia-silbido-motor-al-acelerar-causas"
+  },
+  "content_html": "<h1>Silbido del motor al acelerar: causas y cómo localizarlo</h1>\n<p class=\"intro\">Un silbido que aparece o cambia de tono al pisar el acelerador tiene varios orígenes posibles, y no todos son graves. Esta guía te ayuda a clasificar el sonido por cuándo aparece, descartar lo sencillo (correa, manguitos, escape) y decidir si puedes seguir circulando o conviene parar.</p>\n<h2>Ficha técnica</h2>\n<table class=\"ficha\"><tbody><tr><th scope=\"row\">Gravedad del fallo</th><td>Baja a media: depende de si el sonido viene de una correa o de un turbo</td></tr><tr><th scope=\"row\">Sistemas afectados</th><td>Correa de accesorios, admisión, turbo, escape y poleas</td></tr><tr><th scope=\"row\">Coste estimado de taller</th><td>0–700 € según la causa</td></tr><tr><th scope=\"row\">Herramientas necesarias</th><td>Linterna, jabonosa, escáner OBD2 y manual del fabricante</td></tr></tbody></table>\n<!--ad-slot-1-->\n<h2>Síntomas habituales</h2><ul><li>Silbido agudo que sube de tono a medida que sube el régimen.</li><li>Chirrido que aparece solo en los acelerones fuertes o al arrancar en frío.</li><li>Soplido o silbido breve al soltar el pie del acelerador.</li><li>Silbido acompañado de pérdida de fuerza o de humo.</li><li>Sonido que se oye mejor con las ventanillas abiertas y el coche parado en el semáforo.</li><li>Ruido que cambia al encender el aire acondicionado o girar el volante a tope.</li></ul>\n<h2>Causas principales</h2><ul><li>Correa de accesorios destensada, cristalizada o con un tensor desgastado.</li><li>Rodamiento de polea, alternador o bomba de agua con holgura.</li><li>Fuga en un manguito o abrazadera de admisión o de sobrealimentación.</li><li>Turbo con holgura en el eje o con la geometría variable sucia.</li><li>Fuga en el colector de escape o en el tubo antes del catalizador.</li><li>Tubo de vacío agrietado que silba al abrirse la mariposa.</li></ul>\n<h2>Primero: cuándo aparece el silbido</h2><p>El dato más útil es el momento exacto. Un silbido que depende del régimen del motor y no de la velocidad del coche nace en el propio motor o en sus accesorios. Si depende de la velocidad y desaparece con el coche en punto muerto, mira hacia transmisión o neumáticos, que no se tratan aquí. Prueba con el coche parado: acelera en vacío con cuidado, sin pasar de un régimen moderado, y comprueba si el sonido se repite.</p><ul><li>Solo en frío y se va a los minutos: suele ser correa o tensor.</li><li>Solo con carga, en cuesta o a fondo: sospecha de fuga de aire sobrealimentado o del propio turbo.</li><li>Solo al soltar el acelerador: puede ser la válvula de descarga del turbo o una fuga en la admisión.</li><li>Constante y que sube con las revoluciones: correa, polea o rodamiento.</li></ul><h2>Tabla: sonido, causa probable y pista</h2><table class=\"cmp\"><thead><tr><th>Cómo suena</th><th>Causa probable</th><th>Pista adicional</th></tr></thead><tbody><tr><td>Chirrido agudo en arranque en frío</td><td>Correa de accesorios</td><td>Mejora al calentarse o con la correa mojada con agua</td></tr><tr><td>Silbido metálico fino que sube con el régimen</td><td>Turbo con holgura</td><td>Puede ir con humo azulado y consumo de aceite</td></tr><tr><td>Soplido grave al acelerar fuerte</td><td>Fuga en manguito o intercooler</td><td>Aceite en las uniones y falta de empuje</td></tr><tr><td>Silbido en ralentí que cambia al abrir el gas</td><td>Tubo de vacío agrietado</td><td>Ralentí inestable o código de mezcla</td></tr><tr><td>Silbido con olor a quemado y vibración</td><td>Fuga de escape</td><td>Hollín negro alrededor de una junta</td></tr><tr><td>Zumbido rodante continuo</td><td>Rodamiento de polea o alternador</td><td>Ruido al mover la polea con el motor parado</td></tr></tbody></table><h2>Árbol de decisión: del silbido a la causa</h2><ol><li>Con el motor al ralentí, escucha desde el vano motor, sin acercar manos ni cabello a las correas. ¿Hay silbido sin tocar el acelerador? Entonces sospecha de correa, polea o fuga de vacío.</li><li>Si es la correa: comprueba su estado y su tensión según el manual. Una correa cristalizada o con grietas se cambia, no se «arregla».</li><li>Si el silbido solo aparece al acelerar: inspecciona manguitos e intercooler en busca de aceite o grietas. El aceite en una unión marca el punto de fuga.</li><li>Si hay soplido y pérdida de empuje: sigue con la guía de fugas en intercooler y manguitos, y compara con el lag del turbo.</li><li>Si el silbido es metálico, fino y va con humo o consumo de aceite: para y pasa a la guía de síntomas de turbo averiado.</li><li>Si huele a gases o se ve hollín: revisa colector y juntas de escape, nunca con el motor caliente.</li><li>Si nada de esto explica el sonido, pide a un taller que use un estetoscopio mecánico y una prueba de estanqueidad.</li></ol>\n<h2>Cómo localizar el silbido paso a paso</h2><ol><li>Con el coche frío y parado, abre el capó y revisa a simple vista correa, tensor y poleas: grietas, desgaste en los bordes o brillo.</li><li>Escucha el motor al ralentí y anota si el silbido ya existe sin pisar el pedal.</li><li>Pide a otra persona que acelere con suavidad mientras tú escuchas desde una distancia segura, sin meter las manos.</li><li>Rocía un poco de agua en la correa con el motor al ralentí: si el ruido desaparece unos segundos, el origen es la correa o su tensión.</li><li>Revisa manguitos, abrazaderas y conexiones del intercooler; busca aceite, grietas o manguitos hinchados.</li><li>Comprueba los tubos de vacío finos en busca de grietas o terminales sueltos, sin forzarlos.</li><li>Mira el colector y el tubo de escape en busca de hollín alrededor de las uniones.</li><li>Conecta un escáner OBD2 y lee códigos de presión de sobrealimentación o mezcla pobre.</li><li>Si localizas el origen, repáralo; si no, no desmontes el turbo: lleva el coche a diagnosticar.</li></ol>\n<h2>Cuánto cuesta</h2><table class=\"cmp\"><thead><tr><th>Intervención</th><th>Rango orientativo</th><th>Qué influye</th></tr></thead><tbody><tr><td>Diagnóstico con estetoscopio y prueba de fugas</td><td>40–120 €</td><td>Tiempo de taller</td></tr><tr><td>Correa de accesorios</td><td>40–150 €</td><td>Si se cambia también el tensor</td></tr><tr><td>Tensor o polea</td><td>60–250 €</td><td>Modelo y accesibilidad</td></tr><tr><td>Manguito o abrazadera de admisión</td><td>20–180 €</td><td>Si lleva sensor integrado</td></tr><tr><td>Tubo de vacío</td><td>15–90 €</td><td>Longitud y mano de obra</td></tr><tr><td>Junta de colector de escape</td><td>120–450 €</td><td>Tornillería oxidada</td></tr><tr><td>Turbo reconstruido o nuevo</td><td>500–1.800 €</td><td>Modelo y mano de obra</td></tr></tbody></table><p>Son rangos orientativos en España y varían según modelo, zona y taller. Pide siempre presupuesto desglosado.</p><h2>Errores frecuentes</h2><ul><li>Echar spray en la correa para silenciarla: tapa el síntoma y la desgasta.</li><li>Cambiar el turbo sin haber descartado fugas de aire o una correa suelta.</li><li>Acercar las manos a las poleas con el motor en marcha para «notar» el rodamiento.</li><li>Ignorar un silbido metálico nuevo hasta que se convierte en una avería grande.</li><li>Confundir un silbido de turbo con el de un tubo de vacío y repararlo mal.</li></ul><h2>Cuándo llevarlo al taller</h2><ul><li>Si el silbido es metálico y creciente, o se acompaña de humo azul o consumo de aceite.</li><li>Si hay pérdida clara de fuerza o el coche entra en modo de emergencia.</li><li>Cuando encuentras aceite en manguitos y no sabes de dónde viene.</li><li>Si el testigo de motor se enciende junto con el sonido.</li><li>Si la correa muestra grietas o se oye un chirrido persistente.</li></ul><h2>Seguridad</h2><p>No metas las manos, el pelo ni la ropa cerca de correas y poleas con el motor en marcha: pueden engancharse. No toques el turbo ni el escape tras circular, porque están a temperatura muy alta. Si el silbido se acompaña de pérdida de fuerza, evita adelantamientos e incorporaciones hasta repararlo, y si la correa se rompe puede dejar sin dirección asistida o sin carga de batería: detente en un lugar seguro.</p>\n<!--ad-slot-2-->",
+  "featured_image_prompt": "Ilustración vectorial propia del sitio generada automáticamente; sin servicios externos.",
+  "schema_faq": [
+    {
+      "question": "¿Es normal que el motor silbe un poco al acelerar?",
+      "answer": "Un silbido suave del turbo en aceleración es normal en muchos motores sobrealimentados. Lo anormal es que sea nuevo, más fuerte o metálico."
+    },
+    {
+      "question": "¿Puede una correa suelta silbar solo al acelerar?",
+      "answer": "Sí, al subir el régimen y la carga del alternador o del aire acondicionado la correa patina y chirría más que al ralentí."
+    },
+    {
+      "question": "¿Cómo distingo el silbido de la correa del de una fuga de aire?",
+      "answer": "Si el ruido cambia al mojar la correa con agua, es correa. Si va con falta de empuje y aceite en una unión, es fuga."
+    },
+    {
+      "question": "¿Se puede seguir circulando con el silbido?",
+      "answer": "Con un silbido de correa, para trayectos cortos sí, pero conviene cambiarla. Si es metálico y con humo, mejor no."
+    },
+    {
+      "question": "¿El silbido al soltar el acelerador es grave?",
+      "answer": "No suele serlo: es habitual en la válvula de descarga del turbo. Si es nuevo o muy fuerte, pide revisión."
+    },
+    {
+      "question": "¿Puede una fuga de escape hacer ruido de silbido?",
+      "answer": "Sí, un pequeño orificio en una junta o colector produce un silbido que sube con el régimen y suele ir con olor a gases."
+    },
+    {
+      "question": "¿Cuánto tarda un diagnóstico del silbido?",
+      "answer": "Con prueba de fugas y estetoscopio suele resolverse en menos de una hora de taller en casos normales."
+    }
+  ],
+  "products": [
+    "correa de accesorios",
+    "escáner obd2 bluetooth elm327",
+    "estetoscopio mecánico para motor"
+  ],
+  "related": [
+    "guia-sintomas-turbo-averiado",
+    "guia-turbo-tarda-en-entrar-lag-causas",
+    "guia-intercooler-manguitos-turbo-fuga-sintomas",
+    "guia-ruido-correa-accesorios",
+    "guia-ruido-fuga-tubo-escape",
+    "guia-coche-pierde-potencia",
+    "testigo-motor"
+  ],
+  "featured_image": "/img/articulos/guia-guia-silbido-motor-al-acelerar-causas.webp"
+}
