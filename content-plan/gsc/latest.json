@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "range": [
-  "2026-09-11",
-  "2026-12-08"
+  "2026-09-12",
+  "2026-12-09"
  ],
  "queries": [
   {
@@ -1943,6 +1943,15 @@
   },
   {
    "keys": [
+    "codigo p0110 nissan"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "keys": [
     "codigo p0110 toyota rav4"
    ],
    "clicks": 0,
@@ -2936,9 +2945,9 @@
     "código de avería"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 53
+   "position": 57.5
   },
   {
    "keys": [
@@ -4496,15 +4505,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
-  },
-  {
-   "keys": [
-    "dtc p0600 kia"
-   ],
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 6.7
   }
  ],
  "pages": [
@@ -4540,9 +4540,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 2,
-   "impressions": 105,
-   "ctr": 0.019,
-   "position": 15.6
+   "impressions": 106,
+   "ctr": 0.0189,
+   "position": 16.1
   },
   {
    "keys": [
@@ -4576,9 +4576,9 @@
     "https://obdcodigos.com/codigos/p0420/"
    ],
    "clicks": 2,
-   "impressions": 93,
-   "ctr": 0.0215,
-   "position": 18.5
+   "impressions": 94,
+   "ctr": 0.0213,
+   "position": 18.4
   },
   {
    "keys": [
@@ -4954,9 +4954,9 @@
     "https://obdcodigos.com/blog/sistemas-ayuda-conduccion-adas/"
    ],
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 14.6
+   "position": 18.3
   },
   {
    "keys": [
@@ -5125,9 +5125,9 @@
     "https://obdcodigos.com/codigos/p0110/"
    ],
    "clicks": 0,
-   "impressions": 64,
+   "impressions": 66,
    "ctr": 0,
-   "position": 17.7
+   "position": 19.2
   },
   {
    "keys": [
@@ -6097,9 +6097,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
    "clicks": 0,
-   "impressions": 395,
+   "impressions": 398,
    "ctr": 0,
-   "position": 31.1
+   "position": 31.6
   },
   {
    "keys": [
@@ -8347,6 +8347,16 @@
   },
   {
    "keys": [
+    "codigo p0110 nissan",
+    "https://obdcodigos.com/codigos/p0110/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "keys": [
     "codigo p0110 toyota rav4",
     "https://obdcodigos.com/codigos/p0110/"
    ],
@@ -9451,9 +9461,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 53
+   "position": 57.5
   },
   {
    "keys": [
@@ -16164,16 +16174,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 96
-  },
-  {
-   "keys": [
-    "p0105-17",
-    "https://obdcodigos.com/codigos/p0105/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 24
   }
  ]
 }
