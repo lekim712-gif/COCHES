@@ -1,0 +1,56 @@
+{
+  "type": "guia",
+  "name": "Soplante del habitáculo que no funciona: causas y soluciones",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "review_status": "draft-ia",
+  "generated_by": "Claude (redactada en sesión de trabajo)",
+  "seo": {
+    "meta_title": "Soplante del habitáculo no funciona: causas y coste",
+    "meta_description": "Si no sale aire por los difusores, revisa fusible, relé, resistencia y motor del soplante. Árbol de decisión, coste orientativo en € y cuándo ir al taller.",
+    "slug": "guia-soplante-ventilador-habitaculo-no-funciona-causas"
+  },
+  "content_html": "<h1>Soplante del habitáculo que no funciona: causas y soluciones</h1>\n<p class=\"intro\">La soplante es el ventilador que empuja el aire hacia los difusores del habitáculo. Si deja de funcionar, no sale aire ni frío ni caliente y el parabrisas se empaña. Esta guía ayuda a distinguir si falla el fusible, la resistencia, el motor o el mando, con una comprobación ordenada, un rango de costes en euros y las precauciones eléctricas necesarias.</p>\n<h2>Ficha técnica</h2>\n<table class=\"ficha\"><tbody><tr><th scope=\"row\">Gravedad del fallo</th><td>Media: afecta al desempañado y a la visibilidad, no a la marcha</td></tr><tr><th scope=\"row\">Sistemas afectados</th><td>Climatización, ventilación del habitáculo y circuito eléctrico del mando</td></tr><tr><th scope=\"row\">Coste estimado de taller</th><td>10–400 € según la pieza</td></tr><tr><th scope=\"row\">Herramientas necesarias</th><td>Multímetro, destornilladores, linterna, limpiador de contactos y manual del fabricante</td></tr></tbody></table>\n<!--ad-slot-1-->\n<h2>Síntomas habituales</h2><ul><li>No sale aire por ningún difusor, en ninguna posición del mando.</li><li>Solo funciona la velocidad máxima y las demás no responden.</li><li>El aire sale de forma intermitente o cuando se golpea la zona del salpicadero.</li><li>Se oye un zumbido, un chirrido o un roce rítmico al encender el ventilador.</li><li>Huele a quemado o a plástico caliente al ponerlo en marcha.</li><li>El parabrisas se empaña y no se desempaña aunque se active la función.</li></ul>\n<h2>Causas principales</h2><ul><li>Fusible fundido en el circuito del ventilador.</li><li>Relé del soplante con contactos picados.</li><li>Resistencia o módulo de regulación quemado, típico cuando solo va la velocidad máxima.</li><li>Motor del soplante con escobillas gastadas o cojinetes agarrotados.</li><li>Conector o cableado con falso contacto o terminal fundido.</li><li>Mando de climatizador o botón de velocidad defectuoso.</li><li>Cuerpo extraño o hojas en la jaula del ventilador que lo bloquean.</li></ul>\n<h2>Cómo funciona la soplante y qué la diferencia de una avería de calefacción</h2><p>El soplante es un pequeño motor eléctrico con una turbina en forma de jaula, alojado en la caja de climatización bajo la guantera. Recibe corriente desde un fusible y, a menudo, un relé; su velocidad la regula una resistencia por escalones o un módulo electrónico que controla la tensión. El mando del salpicadero solo envía la orden de velocidad.</p><p>No debe confundirse con una calefacción que no calienta: aquí el problema es que el aire no circula, no que esté frío. Si hay flujo pero la temperatura es incorrecta, consulta la guía de calefacción que no calienta o la del aire acondicionado que no enfría.</p><h2>Tabla: síntoma y componente sospechoso</h2><table class=\"cmp\"><thead><tr><th>Síntoma</th><th>Componente probable</th><th>Cómo se confirma</th></tr></thead><tbody><tr><td>Nada en ninguna velocidad</td><td>Fusible, relé o motor</td><td>Medir tensión en el conector del motor</td></tr><tr><td>Solo velocidad máxima</td><td>Resistencia o módulo de regulación</td><td>Revisar el conector, suele estar quemado</td></tr><tr><td>Intermitente</td><td>Falso contacto o escobillas del motor</td><td>Mover el cableado con el motor en marcha</td></tr><tr><td>Ruido de roce</td><td>Cuerpo extraño o cojinete</td><td>Desmontar y mirar la jaula</td></tr><tr><td>Olor a quemado</td><td>Conector o resistencia sobrecalentados</td><td>Inspección visual del terminal</td></tr><tr><td>Fusible que salta de nuevo</td><td>Motor con consumo excesivo o cortocircuito</td><td>Medir consumo con pinza amperimétrica</td></tr><tr><td>Hay aire pero muy poco</td><td>Filtro de habitáculo obstruido</td><td>Sustituir o comprobar el filtro</td></tr></tbody></table><h2>Árbol de decisión para localizar la avería</h2><ol><li>Enciende el contacto, pon la velocidad máxima y escucha. Si hay ruido del motor pero sale poco aire, revisa filtro de habitáculo y compuertas.</li><li>Si el silencio es total, mira el fusible del ventilador con el manual del fabricante. Si está fundido, no lo cambies sin buscar la causa.</li><li>Cambia de velocidad. Si solo funciona la máxima, sospecha de la resistencia o del módulo de regulación.</li><li>Si no funciona ninguna velocidad y el fusible está bien, comprueba el relé y mide la tensión en el conector del motor.</li><li>Si llega tensión pero el motor no gira, el motor está dañado o agarrotado.</li><li>Si no llega tensión, sigue el cableado hacia el relé y el mando.</li><li>Si funciona al golpear el salpicadero, el falso contacto está en conector o motor.</li></ol>\n<h2>Cómo comprobarlo paso a paso</h2><ol><li>Desconecta el contacto y abre la caja de fusibles que indique el manual; localiza el del ventilador y comprueba visualmente el filamento.</li><li>Si el fusible está fundido, sustitúyelo por otro idéntico y observa si vuelve a fundirse; si lo hace, hay un consumo excesivo en el circuito.</li><li>Retira la guantera siguiendo el manual para acceder a la caja del soplante; suele ir sujeta con clips o tornillos pequeños.</li><li>Desconecta el conector del motor y revisa los terminales: marcas negras o plástico derretido indican falso contacto.</li><li>Con un multímetro, mide la tensión en el conector con el contacto puesto y el mando en velocidad máxima.</li><li>Si llega tensión y el motor no gira, retira la turbina y comprueba que gira libremente y que no hay hojas ni suciedad.</li><li>Revisa el filtro de habitáculo: si está saturado, el caudal cae mucho aunque el motor funcione.</li><li>Si solo falla en velocidades bajas, inspecciona la resistencia o el módulo y su conector.</li><li>Al terminar, monta todo, conecta y prueba todas las velocidades antes de cerrar el salpicadero.</li></ol>\n<h2>Cuánto cuesta</h2><table class=\"cmp\"><thead><tr><th>Intervención</th><th>Rango orientativo</th><th>Qué influye</th></tr></thead><tbody><tr><td>Fusible o relé</td><td>5–40 €</td><td>Pieza barata; el diagnóstico es lo que cuesta</td></tr><tr><td>Filtro de habitáculo</td><td>15–60 €</td><td>Con carbón activo es más caro</td></tr><tr><td>Resistencia o módulo de regulación</td><td>30–180 €</td><td>Modelo y acceso</td></tr><tr><td>Motor del soplante</td><td>80–350 €</td><td>Pieza original o alternativa</td></tr><tr><td>Reparación de conector o cableado</td><td>40–150 €</td><td>Tiempo de mano de obra</td></tr><tr><td>Desmontaje de salpicadero (modelos complicados)</td><td>150–400 €</td><td>Horas de trabajo</td></tr></tbody></table><p>Son rangos orientativos en España y dependen del modelo y del taller. Pide presupuesto desglosado.</p><h2>Errores frecuentes</h2><ul><li>Cambiar el fusible por otro de más amperios para que no salte.</li><li>Sustituir el motor sin comprobar antes la resistencia o el conector.</li><li>Manipular conectores con el contacto puesto y provocar un cortocircuito.</li><li>Ignorar el olor a quemado y dejar que el terminal siga derritiéndose.</li><li>Usar un filtro de habitáculo equivocado que restringe el caudal.</li><li>Golpear el salpicadero repetidamente como solución.</li></ul><h2>Cuándo llevarlo al taller</h2><ul><li>Si el fusible vuelve a fundirse tras cambiarlo.</li><li>Cuando hay olor a quemado o plástico derretido.</li><li>Si el desmontaje del salpicadero es necesario y no tienes experiencia.</li><li>Si el mando es electrónico y la avería parece de comunicación.</li><li>Cuando el desempañado no funciona y conduces a diario con lluvia o frío.</li></ul><h2>Seguridad</h2><p>Desconecta el contacto antes de tocar fusibles o conectores y, si vas a desmontar, retira también la alimentación según el manual. No cambies un fusible por uno de mayor amperaje: es el fusible quien protege el cableado y un exceso puede provocar un incendio. Si trabajas bajo el salpicadero, ten en cuenta que hay módulos del airbag cercanos: no los desconectes ni los golpees. Y si el parabrisas se empaña y no puedes desempañarlo, no conduzcas hasta recuperar la visibilidad.</p><h2>Casos particulares</h2><ul><li>Climatizador bizona: la soplante comparte módulo con otras funciones y el diagnóstico exige escáner.</li><li>Coches con arranque y parada: el motor del ventilador puede cortarse al parar, algo normal en algunos sistemas.</li><li>Vehículos con filtro muy saturado: parece avería del motor cuando solo falta caudal.</li><li>Ruido al arrancar con el frío: a veces se debe a hojas o a un cojinete seco.</li></ul><p>Para una mala refrigeración del habitáculo, revisa también el electroventilador del radiador, que es un elemento distinto.</p>\n<!--ad-slot-2-->",
+  "featured_image_prompt": "Ilustración vectorial propia del sitio generada automáticamente; sin servicios externos.",
+  "schema_faq": [
+    {
+      "question": "¿Por qué no sale aire pero el aire acondicionado funciona?",
+      "answer": "El compresor puede enfriar mientras la soplante no mueve el aire. Revisa fusible, relé, motor y resistencia del ventilador."
+    },
+    {
+      "question": "¿Por qué solo funciona la velocidad máxima?",
+      "answer": "Lo habitual es que la resistencia o el módulo de regulación se hayan quemado y solo pase la corriente directa en la máxima velocidad."
+    },
+    {
+      "question": "¿Puedo cambiar la resistencia yo mismo?",
+      "answer": "En muchos coches es accesible bajo la guantera, pero sigue el manual y desconecta el contacto. Si hay dudas, mejor en taller."
+    },
+    {
+      "question": "¿Qué significa el olor a quemado al encender el ventilador?",
+      "answer": "Suele indicar un conector o una resistencia sobrecalentados. Apaga el ventilador y revisa el terminal cuanto antes."
+    },
+    {
+      "question": "¿Se puede conducir sin la soplante?",
+      "answer": "Es posible, pero sin desempañado la visibilidad se reduce. Evita conducir con lluvia, niebla o frío hasta repararlo."
+    },
+    {
+      "question": "¿Cuánto cuesta un motor de soplante?",
+      "answer": "Entre decenas y unos cientos de euros según el modelo y si se sustituye solo la pieza o también el conjunto."
+    }
+  ],
+  "products": [
+    "multímetro digital automotriz",
+    "juego de fusibles para coche",
+    "filtro de habitáculo de carbón activo"
+  ],
+  "related": [
+    "guia-calefaccion-no-calienta",
+    "guia-aire-acondicionado-no-enfria",
+    "guia-cambio-fusibles",
+    "guia-reles-del-coche-como-comprobarlos",
+    "guia-multimetro-sensores",
+    "guia-electroventilador-no-funciona",
+    "guia-aire-acondicionado-mal-olor"
+  ],
+  "featured_image": "/img/articulos/guia-guia-soplante-ventilador-habitaculo-no-funciona-causas.webp"
+}

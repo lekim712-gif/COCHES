@@ -1,0 +1,56 @@
+{
+  "type": "guia",
+  "name": "Sensor ABS de rueda averiado: síntomas, causas y cómo comprobarlo",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "review_status": "draft-ia",
+  "generated_by": "Claude (redactada en sesión de trabajo)",
+  "seo": {
+    "meta_title": "Sensor ABS de rueda averiado: síntomas y comprobación",
+    "meta_description": "Un sensor ABS averiado enciende el testigo de ABS y ESP y anula la ayuda al frenar. Cómo comprobarlo, qué cuesta repararlo en € y cuándo acudir al taller.",
+    "slug": "guia-sensor-abs-rueda-averiado-sintomas"
+  },
+  "content_html": "<h1>Sensor ABS de rueda averiado: síntomas, causas y cómo comprobarlo</h1>\n<p class=\"intro\">Cada rueda lleva un sensor que mide su velocidad y alimenta al ABS, al control de estabilidad y a otras funciones. Cuando uno falla, se encienden testigos y se pierde ayuda al frenar. Esta guía explica cómo reconocer un sensor averiado, cómo distinguirlo de un anillo dañado o un cable cortado, cuánto cuesta y cuándo es mejor acudir al taller.</p>\n<h2>Ficha técnica</h2>\n<table class=\"ficha\"><tbody><tr><th scope=\"row\">Gravedad del fallo</th><td>Media-alta: el frenado convencional funciona, pero sin ABS ni control de estabilidad</td></tr><tr><th scope=\"row\">Sistemas afectados</th><td>ABS, ESP, control de tracción, cuadro de instrumentos y a veces el cambio</td></tr><tr><th scope=\"row\">Coste estimado de taller</th><td>40–350 € según el sensor y el eje</td></tr><tr><th scope=\"row\">Herramientas necesarias</th><td>Escáner con datos de ABS, multímetro, linterna, limpiador de contactos y manual del fabricante</td></tr></tbody></table>\n<!--ad-slot-1-->\n<h2>Síntomas habituales</h2><ul><li>Testigo de ABS encendido de forma fija.</li><li>Testigo de ESP o de control de tracción encendido a la vez.</li><li>El cuentakilómetros o el velocímetro marcan de forma errática en algunos modelos.</li><li>El ABS actúa a baja velocidad sin necesidad, con vibración en el pedal.</li><li>El control de tracción o el ESP se desactiva y aparece un mensaje de fallo.</li><li>El fallo aparece solo en lluvia, en baches o tras lavar el coche.</li></ul>\n<h2>Causas principales</h2><ul><li>Suciedad metálica o lodo pegados a la punta del sensor.</li><li>Cable del sensor dañado por roce, rotura o humedad en el conector.</li><li>Sensor interno dañado por golpe, calor o envejecimiento.</li><li>Anillo fónico o rueda dentada sucio, oxidado o con dientes dañados.</li><li>Holgura excesiva por rodamiento de rueda gastado, que altera la señal.</li><li>Distancia incorrecta entre sensor y anillo tras una reparación.</li><li>Módulo ABS con fallo interno, mucho menos frecuente.</li></ul>\n<h2>Cómo funciona el sensor de velocidad de rueda</h2><p>El sensor apunta a un anillo dentado o magnetizado que gira con la rueda. Cada diente o polo produce un pulso que el sensor convierte en una señal eléctrica; la centralita ABS compara las cuatro señales para detectar que una rueda va a bloquearse o a patinar. Si una señal falta o es incoherente, desactiva el ABS y las funciones asociadas y enciende el testigo.</p><p>Esta guía se centra en el sensor y su entorno. Para el significado general del aviso consulta el testigo del ABS; si lo que notas es un pedal blando o una pérdida de líquido, revisa la guía del pedal de freno blando y la del líquido de frenos.</p><h2>Tabla: qué puede fallar en cada elemento</h2><table class=\"cmp\"><thead><tr><th>Elemento</th><th>Fallo típico</th><th>Pista en el diagnóstico</th></tr></thead><tbody><tr><td>Punta del sensor</td><td>Suciedad ferrosa o lodo</td><td>Se corrige al limpiar</td></tr><tr><td>Cable y conector</td><td>Rotura interna o humedad</td><td>Señal que aparece y desaparece al moverlo</td></tr><tr><td>Sensor</td><td>Fallo interno</td><td>Sin señal o señal muy débil</td></tr><tr><td>Anillo fónico</td><td>Oxidación o diente roto</td><td>Señal irregular a ciertos giros</td></tr><tr><td>Rodamiento</td><td>Holgura</td><td>Ruido al girar y señal inestable</td></tr><tr><td>Entrehierro</td><td>Montaje incorrecto</td><td>Fallo tras cambiar la pieza</td></tr><tr><td>Módulo ABS</td><td>Fallo interno</td><td>Códigos en varias ruedas a la vez</td></tr></tbody></table><h2>Árbol de decisión para encontrar la rueda y la causa</h2><ol><li>Lee los códigos con un escáner que permita ver ABS: identifica en qué rueda aparece el fallo de velocidad.</li><li>Observa los datos en vivo con el coche rodando despacio: las cuatro velocidades deben ser similares.</li><li>Si una rueda marca cero o valores erráticos, inspecciona ese sensor y su cable.</li><li>Si la señal es débil, limpia la punta del sensor y revisa el anillo fónico.</li><li>Si falla en varias ruedas, sospecha de la alimentación, el fusible del ABS o el módulo.</li><li>Si el fallo desaparece al mover el cable, hay un hilo roto.</li><li>Si el sensor y el cable están bien, revisa el rodamiento de esa rueda.</li></ol>\n<h2>Cómo comprobarlo paso a paso</h2><ol><li>Aparca en llano, aplica el freno de estacionamiento y calza el eje contrario al que vas a mirar.</li><li>Conecta el escáner y anota los códigos de ABS antes de borrar nada; identifica la rueda afectada.</li><li>Con el coche rodando despacio y en un lugar seguro, observa los datos en vivo de velocidad de rueda.</li><li>Si necesitas acceder al sensor, eleva el coche solo con gato adecuado y con caballetes de seguridad; nunca te metas bajo un coche sostenido solo por el gato.</li><li>Inspecciona el cable del sensor desde la rueda hasta el conector: busca cortes, roces con el amortiguador o con el disco y funda dañada.</li><li>Desmonta el sensor con cuidado, limpia la punta con un trapo y un limpiador de contactos y revisa si hay restos metálicos.</li><li>Mira el anillo fónico girando la rueda a mano; busca dientes dañados, oxidación o suciedad.</li><li>Mide la resistencia del sensor si el manual da un valor de referencia; si no coincide, sustitúyelo.</li><li>Tras cualquier cambio, borra códigos y comprueba que los cuatro valores de velocidad coinciden.</li></ol>\n<h2>Cuánto cuesta</h2><table class=\"cmp\"><thead><tr><th>Intervención</th><th>Rango orientativo</th><th>Qué influye</th></tr></thead><tbody><tr><td>Diagnóstico con escáner</td><td>30–90 €</td><td>Acceso y equipo</td></tr><tr><td>Limpieza de sensor y anillo</td><td>30–80 €</td><td>Desmontaje de rueda</td></tr><tr><td>Sensor de rueda (por unidad)</td><td>60–200 €</td><td>Eje delantero o trasero</td></tr><tr><td>Reparación de cable o conector</td><td>40–120 €</td><td>Si se puede reparar o hay que sustituir</td></tr><tr><td>Anillo fónico o rodamiento con sensor</td><td>120–350 €</td><td>Según el montaje</td></tr><tr><td>Módulo ABS (reparación o cambio)</td><td>250–900 €</td><td>Programación necesaria</td></tr></tbody></table><p>Son rangos orientativos en España y dependen del modelo y del taller. Algunos rodamientos integran el sensor y el anillo, lo que cambia el presupuesto.</p><h2>Errores frecuentes</h2><ul><li>Cambiar el sensor sin identificar antes la rueda afectada.</li><li>Borrar el código sin reparar y esperar que no vuelva.</li><li>Usar un sensor que no coincide con el modelo, lo que puede dar señal errónea.</li><li>Desmontar el sensor con la fuerza que lo parte, por estar pegado con óxido.</li><li>Ignorar un rodamiento con holgura que daña el sensor nuevo.</li><li>Circular años con el ABS apagado sin saber que el ESP también deja de ayudar.</li></ul><h2>Cuándo llevarlo al taller</h2><ul><li>Si el testigo de ABS y ESP se enciende y no se apaga.</li><li>Cuando el fallo afecta a varias ruedas.</li><li>Si el pedal vibra o el ABS actúa sin motivo.</li><li>Si el rodamiento de la rueda hace ruido.</li><li>Cuando hay que desmontar discos o pinzas para acceder al sensor.</li></ul><h2>Seguridad</h2><p>Con el ABS desactivado, el coche frena igualmente pero las ruedas pueden bloquearse en una frenada fuerte o en mojado, y el control de estabilidad no corrige derrapes. Adapta la conducción: más distancia, velocidad moderada y cuidado en lluvia. No manipules pinzas, latiguillos ni el grupo hidráulico del ABS sin procedimiento y herramienta adecuados. Al elevar el coche usa caballetes y nunca trabajes bajo un coche sujeto solo con el gato. Si notas el pedal blando, para y pide asistencia.</p><h2>Casos particulares</h2><ul><li>Coches con sensor integrado en el rodamiento: se sustituye el conjunto.</li><li>Vehículos con sensores activos: la señal es digital y se comprueba con osciloscopio o escáner.</li><li>Coches sin ruedas compatibles tras cambiar llantas o neumáticos: puede alterarse la lectura.</li><li>Modelos con velocímetro tomado de las ruedas: un fallo puede afectar también a la lectura de velocidad.</li></ul><p>Para la velocidad de referencia y los datos de ABS puedes consultar la guía de diagnóstico con multímetro de sensores y la del testigo ESP.</p>\n<!--ad-slot-2-->",
+  "featured_image_prompt": "Ilustración vectorial propia del sitio generada automáticamente; sin servicios externos.",
+  "schema_faq": [
+    {
+      "question": "¿Qué pasa si un sensor ABS está averiado?",
+      "answer": "Se enciende el testigo de ABS y a menudo el de ESP. El frenado normal sigue funcionando, pero sin ayuda antibloqueo."
+    },
+    {
+      "question": "¿Puedo conducir con el ABS encendido?",
+      "answer": "Se puede, con precaución, pero sin ABS ni control de estabilidad aumenta el riesgo en mojado o en frenadas fuertes."
+    },
+    {
+      "question": "¿Se puede limpiar un sensor ABS?",
+      "answer": "Sí, a veces basta con limpiar la punta y el anillo si hay restos metálicos o lodo."
+    },
+    {
+      "question": "¿Cómo sé qué rueda falla?",
+      "answer": "El escáner indica la rueda en el código de avería y los datos en vivo muestran cuál marca una velocidad distinta."
+    },
+    {
+      "question": "¿Un rodamiento gastado afecta al sensor?",
+      "answer": "Sí. La holgura altera la distancia entre sensor y anillo y provoca señal irregular."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar un sensor?",
+      "answer": "Desde unas decenas hasta unos cientos de euros según el modelo, el eje y si va integrado en el rodamiento."
+    }
+  ],
+  "products": [
+    "escáner obd2 profesional multimarca",
+    "multímetro digital automotriz",
+    "limpiador de contactos eléctricos"
+  ],
+  "related": [
+    "testigo-abs",
+    "testigo-esp",
+    "testigo-esp-off",
+    "guia-pedal-freno-blando",
+    "guia-liquido-de-frenos",
+    "guia-multimetro-sensores",
+    "guia-cuando-cambiar-frenos"
+  ],
+  "featured_image": "/img/articulos/guia-guia-sensor-abs-rueda-averiado-sintomas.webp"
+}
