@@ -3,12 +3,16 @@ import Base from '../layouts/Base.astro';
 import AdSlot from './AdSlot.astro';
 import Affiliate from './Affiliate.astro';
 import { SITE, CATEGORIES } from '../config';
-import { urlOf, resolveRelated, type Article } from '../lib/articles';
+import { urlOf, resolveRelated, similarArticles, neighbours, type Article } from '../lib/articles';
 import { familyOf } from '../data/families';
 const { article, all, crumbs, extraLinks = [] } = Astro.props as { article: Article; all: Article[]; crumbs: [string, string][]; extraLinks?: Article[] };
 const d = article.data;
 const parts = d.content_html.split(/<!--ad-slot-[12]-->/);
 const related = [...resolveRelated(all, d.related), ...extraLinks].filter((a) => a.id !== article.id);
+const seen = new Set([article.id, ...related.map((a) => a.id)]);
+const more = d.type === 'marca' ? [] : similarArticles(all, article, seen, 6);
+const { prev, next } = d.type === 'marca' ? { prev: null, next: null } : neighbours(all, article);
+const hub = d.type === 'marca' ? null : CATEGORIES[d.type];
 const site = Astro.site!;
 const img = d.featured_image;
 const ogImg = img?.replace(/\.webp$/, '.jpg');
@@ -51,6 +55,13 @@ const jsonLd = [
           <ul>{related.map((a) => <li><a href={urlOf(a)}>{a.data.name}</a></li>)}</ul>
         </section>
       )}
+      {more.length > 0 && (
+        <section class="related more" aria-labelledby="more-h">
+          <h2 id="more-h">Sigue leyendo</h2>
+          <ul>{more.map((a) => <li><a href={urlOf(a)}>{a.data.name}</a></li>)}</ul>
+        </section>
+      )}
+      {hub && <nav class="meta hubnav" aria-label="Más contenido"><a href={`/${hub.path}/`}>Todo: {hub.label}</a>{prev && <> · <a href={urlOf(prev)} rel="prev">Anterior: {prev.data.name}</a></>}{next && <> · <a href={urlOf(next)} rel="next">Siguiente: {next.data.name}</a></>} · <a href="/mapa-del-sitio/">Mapa del sitio</a></nav>}
       {families.length > 0 && <p class="meta" style="border-top:0;padding-top:0;margin-top:1.4rem">Más sobre este sistema: {families.map((f, i) => <>{i > 0 && ' · '}<a href={`/codigos/sistema/${f.slug}/`}>{f.name}</a></>)} · <a href="/lista-codigos-obd2/">Lista de códigos OBD2</a></p>}
       <p class="meta">Última actualización: <time datetime={d.dateModified}>{fmt(d.dateModified)}</time> · <a href="/metodologia/">Cómo elaboramos las fichas</a></p>
       {reviewed

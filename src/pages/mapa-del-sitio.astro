@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, CATEGORIES } from '../config';
+import { allArticles, byType, urlOf, brands, type Article } from '../lib/articles';
+import { FAMILIES } from '../data/families';
+const all = await allArticles();
+// Solo lo indexable: se omiten las fichas que exigen revisión y aún no la tienen.
+const ok = (a: Article) => !!a.data.reviewed_by || !(a.data.needs_review || !SITE.indexUnreviewed);
+const live = all.filter(ok);
+const codes = byType(live, 'codigo').sort((a, b) => a.data.code!.localeCompare(b.data.code!));
+const testigos = byType(live, 'testigo');
+const guias = byType(live, 'guia');
+const blog = byType(live, 'blog').sort((a, b) => b.data.datePublished.localeCompare(a.data.datePublished));
+const marcasList = brands(live);
+const groups: [string, (c: string) => boolean][] = [
+  ['P00 — Combustible, aire y emisiones auxiliares', (c) => /^P00/.test(c)],
+  ['P01 — Mezcla, caudalímetro, presión, temperaturas y sondas', (c) => /^P01/.test(c)],
+  ['P02 — Inyectores, bomba de combustible y turbo', (c) => /^P02/.test(c)],
+  ['P03 — Encendido, cigüeñal y árbol de levas', (c) => /^P03/.test(c)],
+  ['P04 — EGR, catalizador y EVAP', (c) => /^P04/.test(c)],
+  ['P05 — Velocidad, ralentí y tensión del sistema', (c) => /^P05/.test(c)],
+  ['P06 — Centralita y circuitos de salida', (c) => /^P06/.test(c)],
+  ['P07 y P08 — Transmisión', (c) => /^P0[78]/.test(c)],
+  ['P2 — Códigos genéricos adicionales', (c) => /^P2/.test(c)],
+  ['B — Carrocería', (c) => /^B/.test(c)],
+  ['C — Chasis', (c) => /^C/.test(c)],
+  ['U — Red de comunicaciones', (c) => /^U/.test(c)],
+];
+const calcs: [string, string][] = [['/calculadoras/consumo-combustible/', 'Consumo de combustible'], ['/calculadoras/coste-anual-coche/', 'Coste anual de un coche'], ['/calculadoras/medidas-neumaticos/', 'Medidas de neumáticos'], ['/calculadoras/mezcla-refrigerante/', 'Mezcla de refrigerante'], ['/calculadoras/coste-recarga-electrico/', 'Recarga de un coche eléctrico'], ['/calculadoras/conversor-presion-neumaticos/', 'Presión de neumáticos']];
+const info: [string, string][] = [['/', 'Inicio'], ['/asistente-de-averias/', 'Asistente de averías'], ['/lista-codigos-obd2/', 'Lista de códigos OBD2'], ['/metodologia/', 'Metodología editorial'], ['/sobre-nosotros/', 'Sobre nosotros'], ['/autores/revisor-tecnico/', 'Revisor técnico'], ['/contacto/', 'Contacto'], ['/aviso-legal/', 'Aviso legal'], ['/privacidad/', 'Política de privacidad'], ['/cookies/', 'Política de cookies']];
+const total = live.length + calcs.length + FAMILIES.length + info.length;
+const jsonLd = [{ '@type': 'BreadcrumbList', itemListElement: [['Inicio', '/'], ['Mapa del sitio', '/mapa-del-sitio/']].map(([n, h], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: new URL(h, Astro.site!).href })) }];
+---
+<Base title="Mapa del sitio: todas las páginas de OBDCódigos" description={`Mapa del sitio de OBDCódigos: acceso directo a las ${codes.length} fichas de códigos OBD2, testigos del tablero, guías de mantenimiento, blog, marcas y calculadoras.`} jsonLd={jsonLd}>
+  <div class="wrap wide mapa">
+    <nav class="crumbs" aria-label="Migas de pan"><ol><li><a href="/">Inicio</a></li><li><span aria-current="page">Mapa del sitio</span></li></ol></nav>
+    <h1>Mapa del sitio</h1>
+    <p class="lead">Todas las páginas de {SITE.name} en un solo lugar: {total} enlaces organizados por tema. Usa el índice para saltar a la sección que te interese.</p>
+    <nav class="toc" aria-label="Índice del mapa"><p class="toc-t">Secciones</p><ol>
+      <li><a href="#principal">Páginas principales</a></li>
+      <li><a href="#codigos">Códigos OBD2 ({codes.length})</a></li>
+      <li><a href="#sistemas">Códigos por sistema ({FAMILIES.length})</a></li>
+      <li><a href="#testigos">Testigos del tablero ({testigos.length})</a></li>
+      <li><a href="#guias">Guías de mantenimiento y síntomas ({guias.length})</a></li>
+      <li><a href="#blog">Blog ({blog.length})</a></li>
+      <li><a href="#marcas">Por marca ({marcasList.length})</a></li>
+      <li><a href="#calculadoras">Calculadoras ({calcs.length})</a></li>
+    </ol></nav>
+
+    <h2 id="principal">Páginas principales</h2>
+    <ul class="lista-codes">
+      <li><a href="/codigos/">{CATEGORIES.codigo.title}</a></li>
+      <li><a href="/testigos-tablero/">{CATEGORIES.testigo.title}</a></li>
+      <li><a href="/mantenimiento-guias/">{CATEGORIES.guia.title}</a></li>
+      <li><a href="/blog/">{CATEGORIES.blog.title}</a></li>
+      <li><a href="/marcas/">Averías por marca</a></li>
+      <li><a href="/calculadoras/">{CATEGORIES.calc.title}</a></li>
+      {info.map(([h, l]) => <li><a href={h}>{l}</a></li>)}
+    </ul>
+
+    <h2 id="codigos">Códigos OBD2</h2>
+    {groups.map(([r, test]) => { const l = codes.filter((a) => test(a.data.code!)); return l.length > 0 && <section class="lista-grupo"><h3>{r}</h3><ul class="lista-codes">{l.map((a) => <li><a href={urlOf(a)}><b>{a.data.code}</b> {a.data.name}</a></li>)}</ul></section>; })}
+
+    <h2 id="sistemas">Códigos agrupados por sistema</h2>
+    <ul class="lista-codes">{FAMILIES.map((f) => <li><a href={`/codigos/sistema/${f.slug}/`}>{f.name}</a></li>)}</ul>
+
+    <h2 id="testigos">Testigos del tablero</h2>
+    <ul class="lista-codes">{testigos.map((a) => <li><a href={urlOf(a)}>{a.data.name}</a></li>)}</ul>
+
+    <h2 id="guias">Guías de mantenimiento y síntomas</h2>
+    <ul class="lista-codes">{guias.map((a) => <li><a href={urlOf(a)}>{a.data.name}</a></li>)}</ul>
+
+    <h2 id="blog">Blog</h2>
+    <ul class="lista-codes">{blog.map((a) => <li><a href={urlOf(a)}>{a.data.name}</a></li>)}</ul>
+
+    <h2 id="marcas">Por marca</h2>
+    <ul class="lista-codes">{marcasList.map((b) => <li><a href={`/marcas/${b.slug}/`}>{b.name}</a></li>)}</ul>
+
+    <h2 id="calculadoras">Calculadoras</h2>
+    <ul class="lista-codes">{calcs.map(([h, l]) => <li><a href={h}>{l}</a></li>)}</ul>
+  </div>
+</Base>
