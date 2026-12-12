@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "range": [
-  "2026-09-12",
-  "2026-12-09"
+  "2026-09-13",
+  "2026-12-10"
  ],
  "queries": [
   {
@@ -4540,9 +4540,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 2,
-   "impressions": 106,
-   "ctr": 0.0189,
-   "position": 16.1
+   "impressions": 107,
+   "ctr": 0.0187,
+   "position": 16.6
   },
   {
    "keys": [
@@ -4576,9 +4576,9 @@
     "https://obdcodigos.com/codigos/p0420/"
    ],
    "clicks": 2,
-   "impressions": 94,
-   "ctr": 0.0213,
-   "position": 18.4
+   "impressions": 96,
+   "ctr": 0.0208,
+   "position": 18
   },
   {
    "keys": [
@@ -5089,9 +5089,9 @@
     "https://obdcodigos.com/codigos/p0102/"
    ],
    "clicks": 0,
-   "impressions": 65,
+   "impressions": 66,
    "ctr": 0,
-   "position": 37.8
+   "position": 38.1
   },
   {
    "keys": [
@@ -5116,18 +5116,18 @@
     "https://obdcodigos.com/codigos/p0107/"
    ],
    "clicks": 0,
-   "impressions": 52,
+   "impressions": 53,
    "ctr": 0,
-   "position": 46.5
+   "position": 46.2
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/p0110/"
    ],
    "clicks": 0,
-   "impressions": 66,
+   "impressions": 68,
    "ctr": 0,
-   "position": 19.2
+   "position": 19.4
   },
   {
    "keys": [
@@ -5188,9 +5188,9 @@
     "https://obdcodigos.com/codigos/p0132/"
    ],
    "clicks": 0,
-   "impressions": 46,
+   "impressions": 48,
    "ctr": 0,
-   "position": 15.8
+   "position": 18.6
   },
   {
    "keys": [
@@ -5656,18 +5656,18 @@
     "https://obdcodigos.com/codigos/u0121/"
    ],
    "clicks": 0,
-   "impressions": 125,
+   "impressions": 126,
    "ctr": 0,
-   "position": 19.9
+   "position": 20.3
   },
   {
    "keys": [
     "https://obdcodigos.com/codigos/u0140/"
    ],
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 9,
    "ctr": 0,
-   "position": 36.6
+   "position": 35
   },
   {
    "keys": [
