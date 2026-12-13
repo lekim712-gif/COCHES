@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "range": [
-  "2026-09-13",
-  "2026-12-10"
+  "2026-09-14",
+  "2026-12-11"
  ],
  "queries": [
   {
@@ -824,6 +824,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 62
+  },
+  {
+   "keys": [
+    "cambios de aceite de motor"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 99
   },
   {
    "keys": [
@@ -1745,6 +1754,15 @@
   },
   {
    "keys": [
+    "codigo de falla p0341"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "keys": [
     "codigo de falla p0401"
    ],
    "clicks": 0,
@@ -2618,6 +2636,15 @@
   },
   {
    "keys": [
+    "como quitar testigo filtro partículas"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "keys": [
     "como reparar código p0132"
    ],
    "clicks": 0,
@@ -3368,9 +3395,9 @@
     "códigos avería autodata"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 50
+   "position": 61
   },
   {
    "keys": [
@@ -4478,33 +4505,6 @@
    "impressions": 8,
    "ctr": 0,
    "position": 9.4
-  },
-  {
-   "keys": [
-    "dtc p0600 citroen"
-   ],
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 8.3
-  },
-  {
-   "keys": [
-    "dtc p0600 ford"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "keys": [
-    "dtc p0600 honda"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
   }
  ],
  "pages": [
@@ -4540,9 +4540,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 2,
-   "impressions": 107,
-   "ctr": 0.0187,
-   "position": 16.6
+   "impressions": 108,
+   "ctr": 0.0185,
+   "position": 17.1
   },
   {
    "keys": [
@@ -4576,9 +4576,9 @@
     "https://obdcodigos.com/codigos/p0420/"
    ],
    "clicks": 2,
-   "impressions": 96,
-   "ctr": 0.0208,
-   "position": 18
+   "impressions": 98,
+   "ctr": 0.0204,
+   "position": 17.7
   },
   {
    "keys": [
@@ -4657,7 +4657,7 @@
     "https://obdcodigos.com/codigos/p0201/"
    ],
    "clicks": 1,
-   "impressions": 1083,
+   "impressions": 1085,
    "ctr": 0.0009,
    "position": 8.4
   },
@@ -4738,9 +4738,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-bombilla-fundida/"
    ],
    "clicks": 1,
-   "impressions": 45,
-   "ctr": 0.0222,
-   "position": 7.2
+   "impressions": 46,
+   "ctr": 0.0217,
+   "position": 7.3
   },
   {
    "keys": [
@@ -4990,9 +4990,9 @@
     "https://obdcodigos.com/codigos/c0035/"
    ],
    "clicks": 0,
-   "impressions": 35,
+   "impressions": 36,
    "ctr": 0,
-   "position": 16
+   "position": 15.6
   },
   {
    "keys": [
@@ -5017,7 +5017,7 @@
     "https://obdcodigos.com/codigos/p0016/"
    ],
    "clicks": 0,
-   "impressions": 35,
+   "impressions": 36,
    "ctr": 0,
    "position": 41.9
   },
@@ -5053,9 +5053,9 @@
     "https://obdcodigos.com/codigos/p0088/"
    ],
    "clicks": 0,
-   "impressions": 51,
+   "impressions": 52,
    "ctr": 0,
-   "position": 19.3
+   "position": 20.1
   },
   {
    "keys": [
@@ -5125,9 +5125,9 @@
     "https://obdcodigos.com/codigos/p0110/"
    ],
    "clicks": 0,
-   "impressions": 68,
+   "impressions": 69,
    "ctr": 0,
-   "position": 19.4
+   "position": 20.5
   },
   {
    "keys": [
@@ -5341,9 +5341,9 @@
     "https://obdcodigos.com/codigos/p0325/"
    ],
    "clicks": 0,
-   "impressions": 59,
+   "impressions": 60,
    "ctr": 0,
-   "position": 52.9
+   "position": 53.1
   },
   {
    "keys": [
@@ -5359,7 +5359,7 @@
     "https://obdcodigos.com/codigos/p0341/"
    ],
    "clicks": 0,
-   "impressions": 95,
+   "impressions": 96,
    "ctr": 0,
    "position": 30.8
   },
@@ -5665,9 +5665,9 @@
     "https://obdcodigos.com/codigos/u0140/"
    ],
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 12,
    "ctr": 0,
-   "position": 35
+   "position": 26.6
   },
   {
    "keys": [
@@ -5692,9 +5692,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-aceite-cambio-automatico-atf/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 7
+   "position": 32
   },
   {
    "keys": [
@@ -5737,9 +5737,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 31,
+   "impressions": 32,
    "ctr": 0,
-   "position": 51
+   "position": 52.5
   },
   {
    "keys": [
@@ -5962,9 +5962,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-vibraciones-volante/"
    ],
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 16,
    "ctr": 0,
-   "position": 43.6
+   "position": 46.8
   },
   {
    "keys": [
@@ -6034,9 +6034,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-alerta-fatiga/"
    ],
    "clicks": 0,
-   "impressions": 32,
+   "impressions": 33,
    "ctr": 0,
-   "position": 4.7
+   "position": 7.4
   },
   {
    "keys": [
@@ -6097,9 +6097,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
    "clicks": 0,
-   "impressions": 398,
+   "impressions": 401,
    "ctr": 0,
-   "position": 31.6
+   "position": 32
   },
   {
    "keys": [
@@ -6160,9 +6160,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-presion-neumaticos/"
    ],
    "clicks": 0,
-   "impressions": 68,
+   "impressions": 69,
    "ctr": 0,
-   "position": 28.3
+   "position": 28
   },
   {
    "keys": [
@@ -7094,6 +7094,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 62
+  },
+  {
+   "keys": [
+    "cambios de aceite de motor",
+    "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 99
   },
   {
    "keys": [
@@ -8127,6 +8137,16 @@
   },
   {
    "keys": [
+    "codigo de falla p0341",
+    "https://obdcodigos.com/codigos/p0341/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "keys": [
     "codigo de falla p0401",
     "https://obdcodigos.com/codigos/p0401/"
    ],
@@ -9097,6 +9117,16 @@
   },
   {
    "keys": [
+    "como quitar testigo filtro partículas",
+    "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "keys": [
     "como reparar código p0132",
     "https://obdcodigos.com/codigos/p0132/"
    ],
@@ -9931,9 +9961,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 50
+   "position": 61
   },
   {
    "keys": [
@@ -12274,6 +12304,16 @@
    "impressions": 8,
    "ctr": 0,
    "position": 13.4
+  },
+  {
+   "keys": [
+    "es 2024",
+    "https://obdcodigos.com/codigos/u0140/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   },
   {
    "keys": [
@@ -15317,6 +15357,16 @@
   },
   {
    "keys": [
+    "p0088 audi a3",
+    "https://obdcodigos.com/codigos/p0088/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "keys": [
     "p0088 fiat",
     "https://obdcodigos.com/codigos/p0088/"
    ],
@@ -16124,56 +16174,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 36
-  },
-  {
-   "keys": [
-    "p0105 opel",
-    "https://obdcodigos.com/codigos/p0105/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 65
-  },
-  {
-   "keys": [
-    "p0105 terios",
-    "https://obdcodigos.com/codigos/p0105/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 42
-  },
-  {
-   "keys": [
-    "p0105 toyota",
-    "https://obdcodigos.com/codigos/p0105/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 54.5
-  },
-  {
-   "keys": [
-    "p0105 toyota avanza",
-    "https://obdcodigos.com/codigos/p0105/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 45
-  },
-  {
-   "keys": [
-    "p0105 toyota rav4",
-    "https://obdcodigos.com/codigos/p0105/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 96
   }
  ]
 }
