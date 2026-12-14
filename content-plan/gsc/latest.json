@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "range": [
-  "2026-09-14",
-  "2026-12-11"
+  "2026-09-15",
+  "2026-12-12"
  ],
  "queries": [
   {
@@ -3395,9 +3395,9 @@
     "códigos avería autodata"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 61
+   "position": 66
   },
   {
    "keys": [
@@ -4540,9 +4540,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 2,
-   "impressions": 108,
-   "ctr": 0.0185,
-   "position": 17.1
+   "impressions": 110,
+   "ctr": 0.0182,
+   "position": 18.1
   },
   {
    "keys": [
@@ -4576,9 +4576,9 @@
     "https://obdcodigos.com/codigos/p0420/"
    ],
    "clicks": 2,
-   "impressions": 98,
-   "ctr": 0.0204,
-   "position": 17.7
+   "impressions": 101,
+   "ctr": 0.0198,
+   "position": 17.8
   },
   {
    "keys": [
@@ -4639,9 +4639,9 @@
     "https://obdcodigos.com/codigos/p0130/"
    ],
    "clicks": 1,
-   "impressions": 39,
-   "ctr": 0.0256,
-   "position": 48.2
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 48.8
   },
   {
    "keys": [
@@ -4675,9 +4675,9 @@
     "https://obdcodigos.com/codigos/p0403/"
    ],
    "clicks": 1,
-   "impressions": 629,
+   "impressions": 630,
    "ctr": 0.0016,
-   "position": 11.8
+   "position": 11.9
   },
   {
    "keys": [
@@ -5485,9 +5485,9 @@
     "https://obdcodigos.com/codigos/p0501/"
    ],
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 27
+   "position": 23.8
   },
   {
    "keys": [
@@ -5665,9 +5665,9 @@
     "https://obdcodigos.com/codigos/u0140/"
    ],
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 13,
    "ctr": 0,
-   "position": 26.6
+   "position": 24.6
   },
   {
    "keys": [
@@ -5899,9 +5899,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-olor-a-gasolina/"
    ],
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 40.7
+   "position": 45.1
   },
   {
    "keys": [
@@ -6097,9 +6097,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
    "clicks": 0,
-   "impressions": 401,
+   "impressions": 404,
    "ctr": 0,
-   "position": 32
+   "position": 32.4
   },
   {
    "keys": [
@@ -9961,9 +9961,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 61
+   "position": 66
   },
   {
    "keys": [
@@ -14577,6 +14577,16 @@
   },
   {
    "keys": [
+    "olor a gasolina en el carro",
+    "https://obdcodigos.com/mantenimiento-guias/guia-olor-a-gasolina/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
     "olor a goma quemada",
     "https://obdcodigos.com/mantenimiento-guias/guia-olor-a-quemado/"
    ],
@@ -16164,16 +16174,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 58
-  },
-  {
-   "keys": [
-    "p0105 gm",
-    "https://obdcodigos.com/codigos/p0105/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 36
   }
  ]
 }
