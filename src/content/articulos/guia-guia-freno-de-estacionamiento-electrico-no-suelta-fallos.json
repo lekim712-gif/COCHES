@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Freno de estacionamiento eléctrico que no suelta: fallos y qué hacer",
   "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -56,5 +56,7 @@
     "guia-cambio-fusibles",
     "guia-red-can-bus-que-es-como-diagnosticar"
   ],
-  "featured_image": "/img/articulos/guia-guia-freno-de-estacionamiento-electrico-no-suelta-fallos.webp"
+  "featured_image": "/img/articulos/guia-guia-freno-de-estacionamiento-electrico-no-suelta-fallos.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

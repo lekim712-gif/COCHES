@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Acelerador electrónico que no responde: pedal, mariposa y síntomas",
   "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -52,5 +52,7 @@
     "p0121",
     "p0122"
   ],
-  "featured_image": "/img/articulos/guia-guia-acelerador-electronico-no-responde-pedal-mariposa-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-acelerador-electronico-no-responde-pedal-mariposa-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

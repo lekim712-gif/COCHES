@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Sensor ABS de rueda averiado: síntomas, causas y cómo comprobarlo",
   "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -52,5 +52,7 @@
     "guia-multimetro-sensores",
     "guia-cuando-cambiar-frenos"
   ],
-  "featured_image": "/img/articulos/guia-guia-sensor-abs-rueda-averiado-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-sensor-abs-rueda-averiado-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

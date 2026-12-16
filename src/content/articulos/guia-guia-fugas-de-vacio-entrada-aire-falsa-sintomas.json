@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Fugas de vacío y entrada de aire falsa: síntomas y cómo encontrarlas",
   "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -52,5 +52,7 @@
     "p0172",
     "testigo-motor"
   ],
-  "featured_image": "/img/articulos/guia-guia-fugas-de-vacio-entrada-aire-falsa-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-fugas-de-vacio-entrada-aire-falsa-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

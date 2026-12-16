@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Comprar un coche eléctrico de segunda mano: qué revisar antes de pagar",
   "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -57,5 +57,7 @@
     "tipos-de-carga-coche-electrico-lenta-rapida-cuanto-tarda",
     "cargador-coche-electrico-en-casa"
   ],
-  "featured_image": "/img/articulos/blog-comprar-coche-electrico-segunda-mano-que-revisar.webp"
+  "featured_image": "/img/articulos/blog-comprar-coche-electrico-segunda-mano-que-revisar.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

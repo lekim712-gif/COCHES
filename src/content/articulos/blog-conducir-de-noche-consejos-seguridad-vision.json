@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Conducir de noche: visión, luces, fatiga y consejos para ir seguro",
   "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -55,5 +55,7 @@
     "guia-luces-fundidas",
     "sistemas-ayuda-conduccion-adas"
   ],
-  "featured_image": "/img/articulos/blog-conducir-de-noche-consejos-seguridad-vision.webp"
+  "featured_image": "/img/articulos/blog-conducir-de-noche-consejos-seguridad-vision.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Remolque y caravana: qué revisar, cómo conducir y qué consultar en la normativa",
   "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -55,5 +55,7 @@
     "conducir-en-autopista-consejos-seguridad",
     "preparar-itv-causas-suspenso"
   ],
-  "featured_image": "/img/articulos/blog-remolque-caravana-que-revisar-como-conducir.webp"
+  "featured_image": "/img/articulos/blog-remolque-caravana-que-revisar-como-conducir.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

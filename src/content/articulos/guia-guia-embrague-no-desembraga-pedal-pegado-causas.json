@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "El embrague no desembraga o el pedal se queda pegado: causas",
   "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -51,5 +51,7 @@
     "guia-pedal-freno-blando",
     "guia-cuando-cambiar-frenos"
   ],
-  "featured_image": "/img/articulos/guia-guia-embrague-no-desembraga-pedal-pegado-causas.webp"
+  "featured_image": "/img/articulos/guia-guia-embrague-no-desembraga-pedal-pegado-causas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

@@ -2,7 +2,7 @@
   "type": "blog",
   "name": "Motores pequeños con turbo (downsizing): ventajas, fiabilidad y cuidados",
   "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -58,5 +58,7 @@
     "mild-hybrid-micro-hibrido-que-es-compensa",
     "comprar-coche-segunda-mano"
   ],
-  "featured_image": "/img/articulos/blog-motores-pequenos-turbo-downsizing-fiabilidad-cuidados.webp"
+  "featured_image": "/img/articulos/blog-motores-pequenos-turbo-downsizing-fiabilidad-cuidados.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Silbido del motor al acelerar: causas y cómo localizarlo",
   "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -56,5 +56,7 @@
     "guia-coche-pierde-potencia",
     "testigo-motor"
   ],
-  "featured_image": "/img/articulos/guia-guia-silbido-motor-al-acelerar-causas.webp"
+  "featured_image": "/img/articulos/guia-guia-silbido-motor-al-acelerar-causas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

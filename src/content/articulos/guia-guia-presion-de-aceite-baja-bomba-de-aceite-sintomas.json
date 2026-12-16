@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Presión de aceite baja y bomba de aceite: síntomas y qué hacer",
   "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -52,5 +52,7 @@
     "guia-ruido-taques-golpeteo-motor",
     "testigo-motor"
   ],
-  "featured_image": "/img/articulos/guia-guia-presion-de-aceite-baja-bomba-de-aceite-sintomas.webp"
+  "featured_image": "/img/articulos/guia-guia-presion-de-aceite-baja-bomba-de-aceite-sintomas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }

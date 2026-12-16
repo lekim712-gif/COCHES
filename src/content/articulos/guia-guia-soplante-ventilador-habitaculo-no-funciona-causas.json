@@ -2,7 +2,7 @@
   "type": "guia",
   "name": "Soplante del habitáculo que no funciona: causas y soluciones",
   "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-16",
   "review_status": "draft-ia",
   "generated_by": "Claude (redactada en sesión de trabajo)",
   "seo": {
@@ -52,5 +52,7 @@
     "guia-electroventilador-no-funciona",
     "guia-aire-acondicionado-mal-olor"
   ],
-  "featured_image": "/img/articulos/guia-guia-soplante-ventilador-habitaculo-no-funciona-causas.webp"
+  "featured_image": "/img/articulos/guia-guia-soplante-ventilador-habitaculo-no-funciona-causas.webp",
+  "reviewed_by": "Carlos Peláez",
+  "reviewed_at": "2026-12-16"
 }
