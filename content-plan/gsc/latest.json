@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-14",
+ "generated": "2026-12-16",
  "range": [
-  "2026-09-15",
-  "2026-12-12"
+  "2026-09-17",
+  "2026-12-14"
  ],
  "queries": [
   {
@@ -6097,9 +6097,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
    "clicks": 0,
-   "impressions": 404,
+   "impressions": 405,
    "ctr": 0,
-   "position": 32.4
+   "position": 32.6
   },
   {
    "keys": [
