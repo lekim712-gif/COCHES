@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "range": [
-  "2026-09-17",
-  "2026-12-14"
+  "2026-09-18",
+  "2026-12-15"
  ],
  "queries": [
   {
@@ -4576,9 +4576,9 @@
     "https://obdcodigos.com/codigos/p0420/"
    ],
    "clicks": 2,
-   "impressions": 101,
-   "ctr": 0.0198,
-   "position": 17.8
+   "impressions": 102,
+   "ctr": 0.0196,
+   "position": 17.6
   },
   {
    "keys": [
@@ -5737,9 +5737,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 32,
+   "impressions": 33,
    "ctr": 0,
-   "position": 52.5
+   "position": 53
   },
   {
    "keys": [
@@ -5962,9 +5962,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-vibraciones-volante/"
    ],
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 17,
    "ctr": 0,
-   "position": 46.8
+   "position": 48.2
   },
   {
    "keys": [
@@ -6016,9 +6016,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 27,
    "ctr": 0,
-   "position": 59.4
+   "position": 57.3
   },
   {
    "keys": [
@@ -6052,9 +6052,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
    ],
    "clicks": 0,
-   "impressions": 327,
+   "impressions": 340,
    "ctr": 0,
-   "position": 33.4
+   "position": 32.4
   },
   {
    "keys": [
@@ -6151,9 +6151,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-presion-aceite/"
    ],
    "clicks": 0,
-   "impressions": 283,
+   "impressions": 284,
    "ctr": 0,
-   "position": 16.7
+   "position": 16.6
   },
   {
    "keys": [
@@ -6169,9 +6169,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-temperatura-refrigerante/"
    ],
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 20,
    "ctr": 0,
-   "position": 28.1
+   "position": 26.8
   }
  ],
  "query_page": [
