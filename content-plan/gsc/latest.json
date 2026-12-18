@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "range": [
-  "2026-09-18",
-  "2026-12-15"
+  "2026-09-19",
+  "2026-12-16"
  ],
  "queries": [
   {
@@ -4657,7 +4657,7 @@
     "https://obdcodigos.com/codigos/p0201/"
    ],
    "clicks": 1,
-   "impressions": 1085,
+   "impressions": 1086,
    "ctr": 0.0009,
    "position": 8.4
   },
@@ -5737,9 +5737,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 33,
+   "impressions": 34,
    "ctr": 0,
-   "position": 53
+   "position": 53.4
   },
   {
    "keys": [
@@ -6016,9 +6016,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 28,
    "ctr": 0,
-   "position": 57.3
+   "position": 55.3
   },
   {
    "keys": [
@@ -6043,7 +6043,7 @@
     "https://obdcodigos.com/testigos-tablero/testigo-alerta-hielo/"
    ],
    "clicks": 0,
-   "impressions": 196,
+   "impressions": 197,
    "ctr": 0,
    "position": 7.6
   },
@@ -6052,9 +6052,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
    ],
    "clicks": 0,
-   "impressions": 340,
+   "impressions": 343,
    "ctr": 0,
-   "position": 32.4
+   "position": 32.2
   },
   {
    "keys": [
@@ -6151,9 +6151,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-presion-aceite/"
    ],
    "clicks": 0,
-   "impressions": 284,
+   "impressions": 287,
    "ctr": 0,
-   "position": 16.6
+   "position": 16.4
   },
   {
    "keys": [
@@ -13737,6 +13737,16 @@
   },
   {
    "keys": [
+    "mantenimiento de aceite del motor",
+    "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 65
+  },
+  {
+   "keys": [
     "manómetro de mezcla / sonda lambda",
     "https://obdcodigos.com/codigos/p0170/"
    ],
@@ -16164,16 +16174,6 @@
    "impressions": 3,
    "ctr": 0,
    "position": 55
-  },
-  {
-   "keys": [
-    "p0105 fiat",
-    "https://obdcodigos.com/codigos/p0105/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 58
   }
  ]
 }
