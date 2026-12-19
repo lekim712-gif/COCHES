@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "range": [
-  "2026-09-19",
-  "2026-12-16"
+  "2026-09-20",
+  "2026-12-17"
  ],
  "queries": [
   {
@@ -686,9 +686,9 @@
     "cambiar aceite motor"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 41.5
+   "position": 41
   },
   {
    "keys": [
@@ -2834,6 +2834,15 @@
   },
   {
    "keys": [
+    "cual es el filtro de particulas"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
     "cuanto anticongelante lleva un carro"
    ],
    "clicks": 0,
@@ -4496,15 +4505,6 @@
    "impressions": 8,
    "ctr": 0,
    "position": 9.6
-  },
-  {
-   "keys": [
-    "dtc p0600 chevrolet"
-   ],
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 9.4
   }
  ],
  "pages": [
@@ -4558,7 +4558,7 @@
     "https://obdcodigos.com/codigos/p0087/"
    ],
    "clicks": 2,
-   "impressions": 590,
+   "impressions": 591,
    "ctr": 0.0034,
    "position": 11.4
   },
@@ -5485,9 +5485,9 @@
     "https://obdcodigos.com/codigos/p0501/"
    ],
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 10,
    "ctr": 0,
-   "position": 23.8
+   "position": 19.2
   },
   {
    "keys": [
@@ -5737,9 +5737,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 34,
+   "impressions": 35,
    "ctr": 0,
-   "position": 53.4
+   "position": 53
   },
   {
    "keys": [
@@ -6016,9 +6016,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 38,
    "ctr": 0,
-   "position": 55.3
+   "position": 41.2
   },
   {
    "keys": [
@@ -6052,9 +6052,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
    ],
    "clicks": 0,
-   "impressions": 343,
+   "impressions": 352,
    "ctr": 0,
-   "position": 32.2
+   "position": 31.4
   },
   {
    "keys": [
@@ -6088,18 +6088,18 @@
     "https://obdcodigos.com/testigos-tablero/testigo-epc/"
    ],
    "clicks": 0,
-   "impressions": 297,
+   "impressions": 298,
    "ctr": 0,
-   "position": 46.2
+   "position": 46
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
    "clicks": 0,
-   "impressions": 406,
+   "impressions": 408,
    "ctr": 0,
-   "position": 32.5
+   "position": 32.4
   },
   {
    "keys": [
@@ -6118,6 +6118,15 @@
    "impressions": 37,
    "ctr": 0,
    "position": 22.1
+  },
+  {
+   "keys": [
+    "https://obdcodigos.com/testigos-tablero/testigo-glp-gnc/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
   },
   {
    "keys": [
@@ -6151,9 +6160,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-presion-aceite/"
    ],
    "clicks": 0,
-   "impressions": 287,
+   "impressions": 290,
    "ctr": 0,
-   "position": 16.4
+   "position": 16.3
   },
   {
    "keys": [
@@ -6941,9 +6950,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 41.5
+   "position": 41
   },
   {
    "keys": [
@@ -9334,6 +9343,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 9
+  },
+  {
+   "keys": [
+    "cual es el filtro de particulas",
+    "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "keys": [
@@ -16164,16 +16183,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
-  },
-  {
-   "keys": [
-    "p0105",
-    "https://obdcodigos.com/codigos/p0105/"
-   ],
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 55
   }
  ]
 }
