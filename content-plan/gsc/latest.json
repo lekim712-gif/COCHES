@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "range": [
-  "2026-09-20",
-  "2026-12-17"
+  "2026-09-21",
+  "2026-12-18"
  ],
  "queries": [
   {
@@ -707,6 +707,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 74
+  },
+  {
+   "keys": [
+    "cambiar el aceite"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
   },
   {
    "keys": [
@@ -4496,15 +4505,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 82
-  },
-  {
-   "keys": [
-    "dtc p0600 audi"
-   ],
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 9.6
   }
  ],
  "pages": [
@@ -5386,9 +5386,9 @@
     "https://obdcodigos.com/codigos/p0401/"
    ],
    "clicks": 0,
-   "impressions": 119,
+   "impressions": 120,
    "ctr": 0,
-   "position": 43.1
+   "position": 42.8
   },
   {
    "keys": [
@@ -5485,9 +5485,9 @@
     "https://obdcodigos.com/codigos/p0501/"
    ],
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 19.2
+   "position": 17.5
   },
   {
    "keys": [
@@ -5665,9 +5665,9 @@
     "https://obdcodigos.com/codigos/u0140/"
    ],
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 17,
    "ctr": 0,
-   "position": 22.9
+   "position": 19.1
   },
   {
    "keys": [
@@ -5737,9 +5737,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 35,
+   "impressions": 36,
    "ctr": 0,
-   "position": 53
+   "position": 53.1
   },
   {
    "keys": [
@@ -6016,9 +6016,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 38,
+   "impressions": 53,
    "ctr": 0,
-   "position": 41.2
+   "position": 29.9
   },
   {
    "keys": [
@@ -6052,9 +6052,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
    ],
    "clicks": 0,
-   "impressions": 352,
+   "impressions": 356,
    "ctr": 0,
-   "position": 31.4
+   "position": 31
   },
   {
    "keys": [
@@ -6088,9 +6088,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-epc/"
    ],
    "clicks": 0,
-   "impressions": 298,
+   "impressions": 299,
    "ctr": 0,
-   "position": 46
+   "position": 45.9
   },
   {
    "keys": [
@@ -6160,9 +6160,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-presion-aceite/"
    ],
    "clicks": 0,
-   "impressions": 290,
+   "impressions": 297,
    "ctr": 0,
-   "position": 16.3
+   "position": 15.9
   },
   {
    "keys": [
@@ -6973,6 +6973,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 74
+  },
+  {
+   "keys": [
+    "cambiar el aceite",
+    "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
   },
   {
    "keys": [
@@ -14276,6 +14286,16 @@
   },
   {
    "keys": [
+    "nose",
+    "https://obdcodigos.com/codigos/p0401/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
     "o0102",
     "https://obdcodigos.com/codigos/p0102/"
    ],
@@ -16163,26 +16183,6 @@
    "impressions": 5,
    "ctr": 0,
    "position": 46.4
-  },
-  {
-   "keys": [
-    "p0104 purpose code description",
-    "https://obdcodigos.com/codigos/p0104/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 63
-  },
-  {
-   "keys": [
-    "p0104 vw 2.0 tdi",
-    "https://obdcodigos.com/codigos/p0104/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
   }
  ]
 }
