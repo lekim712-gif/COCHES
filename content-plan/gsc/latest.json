@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "range": [
-  "2026-09-22",
-  "2026-12-19"
+  "2026-09-23",
+  "2026-12-20"
  ],
  "queries": [
   {
@@ -248,6 +248,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 78
+  },
+  {
+   "keys": [
+    "5 cm"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   },
   {
    "keys": [
@@ -785,9 +794,9 @@
     "cambio de aceite de motor"
    ],
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 72.9
+   "position": 71.3
   },
   {
    "keys": [
@@ -3518,6 +3527,15 @@
   },
   {
    "keys": [
+    "de un alternador"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
     "desgaste forro de frenos"
    ],
    "clicks": 0,
@@ -4487,24 +4505,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 49
-  },
-  {
-   "keys": [
-    "dtc p0500 renault"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 49
-  },
-  {
-   "keys": [
-    "dtc p0562 chevrolet"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 82
   }
  ],
  "pages": [
@@ -5350,9 +5350,9 @@
     "https://obdcodigos.com/codigos/p0335/"
    ],
    "clicks": 0,
-   "impressions": 235,
+   "impressions": 236,
    "ctr": 0,
-   "position": 26.3
+   "position": 26.2
   },
   {
    "keys": [
@@ -5485,9 +5485,9 @@
     "https://obdcodigos.com/codigos/p0501/"
    ],
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 16,
    "ctr": 0,
-   "position": 14.1
+   "position": 12.6
   },
   {
    "keys": [
@@ -5665,9 +5665,9 @@
     "https://obdcodigos.com/codigos/u0140/"
    ],
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 19,
    "ctr": 0,
-   "position": 18.1
+   "position": 17.2
   },
   {
    "keys": [
@@ -5737,7 +5737,7 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 37,
+   "impressions": 38,
    "ctr": 0,
    "position": 53.2
   },
@@ -6016,9 +6016,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 63,
+   "impressions": 66,
    "ctr": 0,
-   "position": 25.4
+   "position": 24.3
   },
   {
    "keys": [
@@ -6052,9 +6052,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
    ],
    "clicks": 0,
-   "impressions": 363,
+   "impressions": 373,
    "ctr": 0,
-   "position": 30.5
+   "position": 29.7
   },
   {
    "keys": [
@@ -6088,9 +6088,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-epc/"
    ],
    "clicks": 0,
-   "impressions": 300,
+   "impressions": 302,
    "ctr": 0,
-   "position": 45.8
+   "position": 45.5
   },
   {
    "keys": [
@@ -6453,6 +6453,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 78
+  },
+  {
+   "keys": [
+    "5 cm",
+    "https://obdcodigos.com/testigos-tablero/testigo-abs/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   },
   {
    "keys": [
@@ -7060,9 +7070,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 72.9
+   "position": 71.3
   },
   {
    "keys": [
@@ -10106,6 +10116,16 @@
   },
   {
    "keys": [
+    "de un alternador",
+    "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
     "desgaste forro de frenos",
     "https://obdcodigos.com/testigos-tablero/testigo-pastillas-freno/"
    ],
@@ -11553,6 +11573,16 @@
    "impressions": 6,
    "ctr": 0,
    "position": 62.7
+  },
+  {
+   "keys": [
+    "encendido",
+    "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
   },
   {
    "keys": [
@@ -16153,36 +16183,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 69
-  },
-  {
-   "keys": [
-    "p0104 citroen",
-    "https://obdcodigos.com/codigos/p0104/"
-   ],
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 34.8
-  },
-  {
-   "keys": [
-    "p0104 citroen 1.6 hdi",
-    "https://obdcodigos.com/codigos/p0104/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 99
-  },
-  {
-   "keys": [
-    "p0104 citroen c4 1.6 hdi",
-    "https://obdcodigos.com/codigos/p0104/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 60
   }
  ]
 }
