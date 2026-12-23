@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "range": [
-  "2026-09-23",
-  "2026-12-20"
+  "2026-09-24",
+  "2026-12-21"
  ],
  "queries": [
   {
@@ -695,9 +695,9 @@
     "cambiar aceite motor"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 41
+   "position": 48
   },
   {
    "keys": [
@@ -2645,6 +2645,15 @@
   },
   {
    "keys": [
+    "como quitar el testigo de abs del tablero"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
     "como quitar testigo filtro particulas"
    ],
    "clicks": 0,
@@ -3002,6 +3011,15 @@
    "impressions": 4,
    "ctr": 0,
    "position": 57.5
+  },
+  {
+   "keys": [
+    "código de error en pantalla"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "keys": [
@@ -4487,24 +4505,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 36
-  },
-  {
-   "keys": [
-    "dtc p0500 lexus"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 55
-  },
-  {
-   "keys": [
-    "dtc p0500 mercedes-benz"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 49
   }
  ],
  "pages": [
@@ -4513,7 +4513,7 @@
     "https://obdcodigos.com/codigos/p0101/"
    ],
    "clicks": 4,
-   "impressions": 468,
+   "impressions": 469,
    "ctr": 0.0085,
    "position": 15
   },
@@ -4657,7 +4657,7 @@
     "https://obdcodigos.com/codigos/p0201/"
    ],
    "clicks": 1,
-   "impressions": 1086,
+   "impressions": 1087,
    "ctr": 0.0009,
    "position": 8.4
   },
@@ -5044,9 +5044,9 @@
     "https://obdcodigos.com/codigos/p0069/"
    ],
    "clicks": 0,
-   "impressions": 35,
+   "impressions": 36,
    "ctr": 0,
-   "position": 12.3
+   "position": 12.2
   },
   {
    "keys": [
@@ -5665,9 +5665,9 @@
     "https://obdcodigos.com/codigos/u0140/"
    ],
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 24,
    "ctr": 0,
-   "position": 17.2
+   "position": 13.8
   },
   {
    "keys": [
@@ -5737,9 +5737,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 38,
+   "impressions": 39,
    "ctr": 0,
-   "position": 53.2
+   "position": 53.6
   },
   {
    "keys": [
@@ -5872,9 +5872,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-itv-emisiones/"
    ],
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 25,
    "ctr": 0,
-   "position": 35.2
+   "position": 34.1
   },
   {
    "keys": [
@@ -6016,9 +6016,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 66,
+   "impressions": 75,
    "ctr": 0,
-   "position": 24.3
+   "position": 21.6
   },
   {
    "keys": [
@@ -6034,9 +6034,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-alerta-fatiga/"
    ],
    "clicks": 0,
-   "impressions": 33,
+   "impressions": 35,
    "ctr": 0,
-   "position": 7.4
+   "position": 7.1
   },
   {
    "keys": [
@@ -6052,9 +6052,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
    ],
    "clicks": 0,
-   "impressions": 373,
+   "impressions": 380,
    "ctr": 0,
-   "position": 29.7
+   "position": 29.2
   },
   {
    "keys": [
@@ -6088,9 +6088,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-epc/"
    ],
    "clicks": 0,
-   "impressions": 302,
+   "impressions": 303,
    "ctr": 0,
-   "position": 45.5
+   "position": 45.3
   },
   {
    "keys": [
@@ -6160,9 +6160,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-presion-aceite/"
    ],
    "clicks": 0,
-   "impressions": 298,
+   "impressions": 302,
    "ctr": 0,
-   "position": 15.9
+   "position": 15.7
   },
   {
    "keys": [
@@ -6960,9 +6960,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 41
+   "position": 48
   },
   {
    "keys": [
@@ -9136,6 +9136,16 @@
   },
   {
    "keys": [
+    "como quitar el testigo de abs del tablero",
+    "https://obdcodigos.com/testigos-tablero/testigo-abs/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
     "como quitar testigo filtro particulas",
     "https://obdcodigos.com/testigos-tablero/testigo-filtro-particulas/"
    ],
@@ -9533,6 +9543,16 @@
    "impressions": 4,
    "ctr": 0,
    "position": 57.5
+  },
+  {
+   "keys": [
+    "código de error en pantalla",
+    "https://obdcodigos.com/codigos/p0201/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "keys": [
@@ -16163,26 +16183,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 51
-  },
-  {
-   "keys": [
-    "p0104",
-    "https://obdcodigos.com/codigos/p0104/"
-   ],
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 26.7
-  },
-  {
-   "keys": [
-    "p0104 1.6 hdi",
-    "https://obdcodigos.com/codigos/p0104/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 69
   }
  ]
 }
