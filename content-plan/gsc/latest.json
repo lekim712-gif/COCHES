@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "range": [
-  "2026-09-24",
-  "2026-12-21"
+  "2026-09-25",
+  "2026-12-22"
  ],
  "queries": [
   {
@@ -293,6 +293,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 21
+  },
+  {
+   "keys": [
+    "abs?"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "keys": [
@@ -647,6 +656,15 @@
   },
   {
    "keys": [
+    "cada cuanto hay que hacer el cambio de aceite"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
     "calefacción del coche no funciona"
    ],
    "clicks": 0,
@@ -695,9 +713,9 @@
     "cambiar aceite motor"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 48
+   "position": 50.2
   },
   {
    "keys": [
@@ -794,7 +812,7 @@
     "cambio de aceite de motor"
    ],
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
    "position": 71.3
   },
@@ -2477,9 +2495,9 @@
     "codigos de error obd2"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 64
+   "position": 78.5
   },
   {
    "keys": [
@@ -4487,24 +4505,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 68
-  },
-  {
-   "keys": [
-    "dtc p0455 cadillac"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "keys": [
-    "dtc p0463 toyota"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 36
   }
  ],
  "pages": [
@@ -4540,9 +4540,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 2,
-   "impressions": 111,
-   "ctr": 0.018,
-   "position": 18
+   "impressions": 112,
+   "ctr": 0.0179,
+   "position": 18.7
   },
   {
    "keys": [
@@ -5485,9 +5485,9 @@
     "https://obdcodigos.com/codigos/p0501/"
    ],
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 18,
    "ctr": 0,
-   "position": 12.6
+   "position": 11.3
   },
   {
    "keys": [
@@ -5737,9 +5737,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 41,
    "ctr": 0,
-   "position": 53.6
+   "position": 54.2
   },
   {
    "keys": [
@@ -6016,18 +6016,18 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 75,
+   "impressions": 82,
    "ctr": 0,
-   "position": 21.6
+   "position": 19.8
   },
   {
    "keys": [
     "https://obdcodigos.com/testigos-tablero/testigo-adblue/"
    ],
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 40,
    "ctr": 0,
-   "position": 58.7
+   "position": 57.3
   },
   {
    "keys": [
@@ -6052,9 +6052,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
    ],
    "clicks": 0,
-   "impressions": 380,
+   "impressions": 390,
    "ctr": 0,
-   "position": 29.2
+   "position": 28.5
   },
   {
    "keys": [
@@ -6160,9 +6160,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-presion-aceite/"
    ],
    "clicks": 0,
-   "impressions": 302,
+   "impressions": 307,
    "ctr": 0,
-   "position": 15.7
+   "position": 15.4
   },
   {
    "keys": [
@@ -6503,6 +6503,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 21
+  },
+  {
+   "keys": [
+    "abs?",
+    "https://obdcodigos.com/testigos-tablero/testigo-abs/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "keys": [
@@ -6906,6 +6916,16 @@
   },
   {
    "keys": [
+    "cada cuanto hay que hacer el cambio de aceite",
+    "https://obdcodigos.com/testigos-tablero/testigo-presion-aceite/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
     "calefacción del coche no funciona",
     "https://obdcodigos.com/mantenimiento-guias/guia-calefaccion-no-calienta/"
    ],
@@ -6960,9 +6980,9 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 48
+   "position": 50.2
   },
   {
    "keys": [
@@ -7070,7 +7090,7 @@
     "https://obdcodigos.com/mantenimiento-guias/guia-cambio-aceite/"
    ],
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
    "position": 71.3
   },
@@ -8950,9 +8970,9 @@
     "https://obdcodigos.com/"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 64
+   "position": 78.5
   },
   {
    "keys": [
@@ -16163,26 +16183,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 63
-  },
-  {
-   "keys": [
-    "p0102 vw",
-    "https://obdcodigos.com/codigos/p0102/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 62.5
-  },
-  {
-   "keys": [
-    "p0103 español",
-    "https://obdcodigos.com/codigos/p0113/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 51
   }
  ]
 }
