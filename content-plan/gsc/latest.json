@@ -1,9 +1,9 @@
 {
  "site": "sc-domain:obdcodigos.com",
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "range": [
-  "2026-09-25",
-  "2026-12-22"
+  "2026-09-26",
+  "2026-12-23"
  ],
  "queries": [
   {
@@ -2906,6 +2906,15 @@
   },
   {
    "keys": [
+    "cuanto dura"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
     "cuanto tarda en cargar una batería de coche con un cargador de batería"
    ],
    "clicks": 0,
@@ -4496,15 +4505,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 94
-  },
-  {
-   "keys": [
-    "dtc p0441 audi"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 68
   }
  ],
  "pages": [
@@ -5044,9 +5044,9 @@
     "https://obdcodigos.com/codigos/p0069/"
    ],
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 37,
    "ctr": 0,
-   "position": 12.2
+   "position": 13.9
   },
   {
    "keys": [
@@ -5485,9 +5485,9 @@
     "https://obdcodigos.com/codigos/p0501/"
    ],
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 21,
    "ctr": 0,
-   "position": 11.3
+   "position": 9.9
   },
   {
    "keys": [
@@ -5665,9 +5665,9 @@
     "https://obdcodigos.com/codigos/u0140/"
    ],
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 25,
    "ctr": 0,
-   "position": 13.8
+   "position": 13.3
   },
   {
    "keys": [
@@ -6016,9 +6016,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-abs/"
    ],
    "clicks": 0,
-   "impressions": 82,
+   "impressions": 94,
    "ctr": 0,
-   "position": 19.8
+   "position": 17.5
   },
   {
    "keys": [
@@ -6052,9 +6052,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
    ],
    "clicks": 0,
-   "impressions": 390,
+   "impressions": 405,
    "ctr": 0,
-   "position": 28.5
+   "position": 27.4
   },
   {
    "keys": [
@@ -6088,9 +6088,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-epc/"
    ],
    "clicks": 0,
-   "impressions": 303,
+   "impressions": 306,
    "ctr": 0,
-   "position": 45.3
+   "position": 44.9
   },
   {
    "keys": [
@@ -6160,9 +6160,9 @@
     "https://obdcodigos.com/testigos-tablero/testigo-presion-aceite/"
    ],
    "clicks": 0,
-   "impressions": 307,
+   "impressions": 316,
    "ctr": 0,
-   "position": 15.4
+   "position": 15
   },
   {
    "keys": [
@@ -9426,6 +9426,16 @@
   },
   {
    "keys": [
+    "cuanto dura",
+    "https://obdcodigos.com/testigos-tablero/testigo-bateria/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
     "cuanto tarda en cargar una batería de coche con un cargador de batería",
     "https://obdcodigos.com/mantenimiento-guias/guia-cargar-bateria/"
    ],
@@ -12603,6 +12613,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 6
+  },
+  {
+   "keys": [
+    "fiat p0069-62",
+    "https://obdcodigos.com/codigos/p0069/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 74
   },
   {
    "keys": [
@@ -16163,26 +16183,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 44
-  },
-  {
-   "keys": [
-    "p0102 mitsubishi",
-    "https://obdcodigos.com/codigos/p0102/"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 49
-  },
-  {
-   "keys": [
-    "p0102 volkswagen",
-    "https://obdcodigos.com/codigos/p0102/"
-   ],
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 63
   }
  ]
 }
